@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {registerIntent} from '../src/chief-question-intent.js';
+test('summary means aggregate, not search term',()=>{for(const q of ['Provide me a submittal summary.','Submittal summary','How many submittals are open?','Give me a breakdown of submittals'])assert.equal(registerIntent(q).operation,'aggregate',q)});
+test('follow-ups retain register and can change status',()=>{assert.deepEqual(registerIntent('How many are approved?',{register:'submittal'}),{kind:'submittal',operation:'aggregate',status:'approved',followUp:true});assert.equal(registerIntent('Which ones are open?',{register:'rfi'}).kind,'rfi')});
+test('search and unrelated questions remain distinct',()=>{assert.equal(registerIntent('Show me lead abatement submittals').operation,'list');assert.equal(registerIntent('Summarize the project'),null)});
