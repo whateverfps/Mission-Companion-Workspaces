@@ -1,27 +1,46 @@
-// Short, auditable meeting brief assembled from already checked source facts.
-// Does not infer approvals, blockers or completed work from dates/status alone.
-export function buildStartDecisionBrief({workspace,from,end,selected=[],contractor=[],approvals=[],links=[],clauses=[],checks=[],openRfi=[],openSub=[],scheduleDate='',lookaheadDate='',unmatched=0}){
- const scope=workspace?.name||'Building';
- const rows=[`**${scope} · Start decision**`,
- '**Decision: Start authorization not established by the available records.** This is not a determination that work is prohibited or delayed.',
- '**Verified from imported records:**',
- `- P6 data date ${scheduleDate||'unknown'}: ${selected.length} relevant planned ${selected.length===1?'start':'starts'} in the requested window (${from}–${end}).`,
- `- Contractor lookahead ${lookaheadDate||'date unknown'}: ${contractor.length} relevant planned ${contractor.length===1?'activity':'activities'}. Dates are plans, not proof of progress.`,
- `- ${openRfi.length} open RFIs and ${openSub.length} open/revision-required submittals in this workspace; none is automatically a blocker.`];
- for(const a of contractor.slice(0,3))rows.push(`- Contractor: ${a.name} (${a.start}–${a.finish}; row ${a.row||'unreported'}).`);
- for(const a of selected.slice(0,3))rows.push(`- P6 ${a.id}: ${a.name} (${a.start||'undated'}).`);
- rows.push('**Potential constraints requiring confirmation:**');
- const candidates=links.filter(x=>!/^approved|^A$/i.test(x.status||'')||x.ambiguousRevision);
- if(candidates.length)for(const l of candidates.slice(0,3))rows.push(`- Submittal ${l.number||l.recordId}, rev ${l.revision||'unreported'} (${l.status||'status unknown'}) explicitly references P6 ${l.activityId}. Confirm whether its approval is a prerequisite.`);
- if(approvals.length)for(const a of approvals.filter(x=>x.workLink!=='unverified').slice(0,2))rows.push(`- Submittal ${a.number||a.recordId}, rev ${a.revision||'unreported'} (${a.status}) relates to this building/work. Verify signed approval and applicability.`);
- for(const c of checks.filter(x=>x.status==='planning-date-conflict').slice(0,2))rows.push(`- Possible sequencing conflict: ${c.target.name}. ${c.description}`);
- if(!candidates.length&&!checks.some(x=>x.status==='planning-date-conflict'))rows.push('- No confirmed work-specific blocker is established by the linked records; missing approval and field evidence still require verification.');
- if(unmatched)rows.push(`- ${unmatched} submittal schedule references could not be uniquely matched to P6; do not assume an impact.`);
- if(clauses.length)for(const c of clauses.slice(0,2))rows.push(`- Spec §${c.section} ¶${c.paragraph} identifies a ${c.method} pre-start requirement; confirm this method applies before using it as a gate.`);
- rows.push('**Next actions:**',
- '1. Contractor: identify the exact work activity, current lookahead date, and applicable approved work package.',
- '2. Contractor/CQC: provide signed approvals, preparatory meeting records, and documented field prerequisite completion.',
- '3. COR and relevant site authorities: verify applicable requirements and decide whether the work may proceed.',
- '**Evidence limits:** P6 and contractor plans are not verified actual progress. No schedule delay, denied approval, or start prohibition has been established by this review.');
+import {approvedStatus} from './chief-approval-evidence.js?v=local-review-1';
+import {label} from './schedule-dates.js';
+
+// Each suggested action follows a specific evidence gap. Keep the source ID in
+// the sentence so users can check it even when copying a brief outside the UI.
+export function startChecks({links=[],approvals=[],checks=[],relatedRfi=[],predecessors=[],topic='',selected=[],contractor=[]}){
+ const items=[];
+ for(const c of checks.filter(x=>x.status==='planning-date-conflict').slice(0,2)){
+  items.push('Possible sequencing conflict for '+c.target.name+'. '+c.description);
+ }
+ for(const l of links.filter(x=>!approvedStatus(x.status)||x.ambiguousRevision).slice(0,2)){
+  items.push(`Submittal ${l.number||l.recordId} rev ${l.revision||'unknown'} (${l.status||'status unknown'}) references P6 ${l.activityId}. ${l.ambiguousRevision?'Resolve the revision history first.':'Confirm whether this activity requires acceptance of that revision.'}`);
+ }
+ for(const r of relatedRfi.slice(0,2)){
+  const due=r.due?' · '+(r.overdue?'past due ':'due ')+label(r.due):'';
+  items.push(`RFI ${r.number} · ${r.title} (${r.status}${due}). Confirm ${r.owner?'with '+r.owner+' ':''}whether the answer changes this work.`);
+ }
+ for(const a of approvals.filter(a=>a.workLink!=='unverified'&&!links.some(l=>l.recordId===a.recordId)).slice(0,2)){
+  const action=a.ambiguous?'Resolve the revision history.':a.approved?'Check the signed disposition and conditions.':'Check whether acceptance is needed before starting.';
+  items.push(`Submittal ${a.number||a.recordId} rev ${a.revision||'unknown'} · ${a.title} (${a.status}). ${action}`);
+ }
+ if(predecessors.length){
+  const {id,name,type,target}=predecessors[0];
+  items.push(`Verify the field status of P6 ${id} · ${name}, linked to ${target} (${type||'relationship unspecified'}).`);
+ }
+ if(!selected.length&&!contractor.length)items.push('No matching start or field work appears in this window. Ask for the current activity ID, planned date and field update.');
+ if(/abatement/.test(topic))items.push('Confirm the abatement method, applicable hazard analysis, barrier acceptance and preparatory meeting record.');
+ if(/barrier/.test(topic))items.push('Check the proposed location and assembly against the accepted barrier plan and applicable infection control requirements.');
+ if(!items.length)items.push('Request the signed work package and field checks for the planned activity.');
+ return items;
+}
+
+export function buildStartDecisionBrief({workspace,from,end,selected=[],contractor=[],clauses=[],scheduleDate,lookaheadDate,topic,actions,sequence=[]}){
+ const rows=[`**${workspace.name||workspace.id} · Start decision · ${topic}**`,
+  '**Start authorization not established.** Verify the following before relying on the proposed date.',
+  '**Potential constraints requiring confirmation**',
+  ...actions.slice(0,4).map(x=>'- '+x),
+  `**Plans for ${from} – ${end}**`,
+  `P6 data date ${scheduleDate} · ${selected.length} matching starts. Contractor lookahead dated ${lookaheadDate} · ${contractor.length} overlapping field activities.`];
+ if(sequence.length)rows.push('**Contractor proposed start sequence** (planning only, not authorization)');
+ for(const a of (sequence.length?sequence:contractor).slice(0,5))rows.push(`- Contractor row ${a.row||'unknown'} · ${a.name} · ${label(a.start)} – ${label(a.finish)}`);
+ for(const a of selected.slice(0,3))rows.push(`- P6 ${a.id} · ${a.name} · ${label(a.start)}`);
+ for(const c of clauses.slice(0,2))rows.push(`- §${c.section} ¶${c.paragraph} · ${c.method}. If applicable, submissions are due at least 14 days before the pre-start meeting. Verify the method and meeting date.`);
+ rows.push('Check actual progress and clearance with the contractor and site authorities. These plans alone cannot establish delay or approval.');
  return rows.join('\n');
 }

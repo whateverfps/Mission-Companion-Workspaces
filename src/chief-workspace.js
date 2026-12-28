@@ -1,6 +1,10 @@
-import {startDecisionFollowup} from './chief-decision-followup.js';
+import {answerInContext} from './chief-conversation.js?v=local-review-1';
+import {manualPages} from './chief-manual-pages.js?v=local-review-1';
+import {isClauseQuestion,clauseAnswer,passageRelevant} from './chief-clause-evidence.js?v=local-review-1';
+import {wantsLookahead,writeLookahead} from './chief-lookahead.js?v=local-review-1';
+import {startDecisionFollowup} from './chief-decision-followup.js?v=local-review-1';
 import {registerIntent} from './chief-question-intent.js';
-import {reviewStartDecision} from './chief-decision-review.js?v=start-sequence-20261228';
+import {reviewStartDecision} from './chief-decision-review.js?v=local-review-1';
 import {BEDFORD_PROJECT_MILESTONES} from './workspace-milestones.js';
 import {rfiRows, submittalRows, specKey, referencedSheets} from './project-records-view.js';
 import {effectiveRecord} from './structured-records.js';
@@ -29,19 +33,17 @@ const fmtTask=t=>`${t.name} · ${day(t.start)&&day(t.finish)?range(t):label(t.st
 const byStart=(a,b)=>day(a.start||a.finish).localeCompare(day(b.start||b.finish));
 const sectionRx=/\b(\d{2}[\s-]?\d{2}[\s-]?\d{2}(?:\.\d{1,2})?)\b/;
 const noData='The current project files do not establish that. Try an RFI number, a sheet ID, a spec topic or a building number.';
-let pagePromise;
-async function getPages(){
- if(!pagePromise)pagePromise=fetch(new URL('project-data/bedford/specifications/chief-pages.json',document.baseURI),{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Specification text unavailable');return r.json()}).catch(e=>{pagePromise=null;throw e});
- return pagePromise;
+export function answerChief(prompt,model,context={},options={}){
+ return answerInContext(answerResolved,prompt,model,context,options);
 }
 
-export async function answerChief(prompt,model,context={},options={}){
- const q=fold(prompt), today=options.today||projectToday(), refs=[], lines=[];
+async function answerResolved(prompt,model,context={},options={}){
+ const q=fold(prompt).replace(/\b(?:3|three)[ -]wk\b/g,'three week').replace(/\birca\b/g,'icra').replace(/\bpast-due\b/g,'past due').replace(/\bover due\b/g,'overdue'), today=options.today||projectToday(), refs=[], lines=[];
  const all=model.records.filter(r=>['submittal','rfi'].includes(r.recordType));
- const sheets=model.drawings.records, sections=model.specificationManual||[];
+ const sheets=model.drawings?.records||[], sections=model.specificationManual||[];
  const links=(model.chiefLinks||[]).filter(l=>l.origin==='pdf-citation');
  const schedule=model.p6Schedule, sourceDate=day(schedule?.summary?.projectDataDate);
- const whole=/\b(project[- ]?wide|campus[- ]?wide|entire project|all (?:buildings|workspaces)|whole project|overall|across the project)\b/.test(q);
+ const whole=/\b(?:for|across) the (?:project|campus)\b|\b(project[- ]?wide|campus[- ]?wide|entire project|all (?:buildings|workspaces)|whole project|overall|across the project)\b/.test(q);
  const asked=scopes(q,model);
  const missing=asked.find(x=>typeof x==='string');
  const last=whole||asked.length?{}:context;
@@ -64,25 +66,33 @@ export async function answerChief(prompt,model,context={},options={}){
  const subs=submittalRows(all,w,conn.relatedSubmittals).filter(r=>r.scope!=='Shared specification');
  const due=r=>r.due?(r.due<today?'past due ':'due ')+label(r.due):'';
  const owner=r=>r.ownerLabel||r.owner;
- const line=r=>[r.record.recordType==='rfi'?'RFI '+r.number:r.number+(r.revision?' rev '+r.revision:''),r.title,r.status,due(r),owner(r)&&r.open?'With '+owner(r):''].filter(Boolean).join(' · ');
+ const line=r=>[r.record.recordType==='rfi'?'RFI '+r.number:r.number+(r.revision?' rev '+r.revision:''),r.title,r.status,due(r),owner(r)&&(r.open||r.revise)?'With '+owner(r):''].filter(Boolean).join(' · ');
  const planned=()=>scheduleFacts({schedule,lookahead:model.contractorLookahead,area:w?area(w):'all',today}).entries;
  const questionRfi=/\brfis?\b|requests? for information/.test(q);
  const requiredItems=/submittal|submit /i.test(q)&&/requir|must|shall|need to submit|per spec|under section/.test(q)&&!/resubmit/.test(q);
  const questionSub=/\bsubmittals?\b|resubmi|d\/rr|revise and/.test(q);
  const number=q.match(/\brfi\s*(?:number|no\.?)?\s*#?\s*0*(\d+)\b/)?.[1];
- const sheetId=q.replace(/\b(?:clin|rfi|section|bldg|spec|building)\s+\d+\b/g,'').match(/\b(?:[a-z]{0,4}\d{1,3}|mcr|bch|site)?[a-z]{1,5}[- ]?\d{3}(?:\.\d+)?[a-z]?\b/i)?.[0];
+ const sheetId=q.replace(/\b(?:on |of )?(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?\b/g,'').replace(/\b(?:clin|rfi|section|bldg|spec|building)\s+\d+\b/g,'').match(/\b(?:[a-z]{0,4}\d{1,3}|mcr|bch|site)?[a-z]{1,5}[- ]?\d{3}(?:\.\d+)?[a-z]?\b/i)?.[0];
  const sec=q.match(sectionRx)?.[1]?.replace(/-/g,' ');
- const direct=specFor(sec||'');
+ const direct=sec?specFor(sec):null;
  const subId=q.match(/\b(?:submittal\s*#?\s*)?(\d\d\s?\d\d\s?\d\d(?:\.\d+)?-\d+)\b/)?.[1];
  const exactTask=q.match(/\bbfv\.[a-z0-9.-]+/i)?.[0]?.replace(/\.$/,'');
  const isDrawing=/\b(drawings?|sheets?|plans?|blueprints?)\b/.test(q)&&!/contractor|lookahead|p6|ahead of|planned|schedule|barrier plan/.test(q);
  const isSpec=/have to submit|when.*submit|\b(specs?|sections?|specifications?|contract|requirements?|require[ds]?|shall|allowance|permitted|code|standard|clause)\b/.test(q);
  const topic=q.replace(/\b(?:our|entire) (?:job|project)\b/g,'').replace(/project[- ]wide|all buildings|entire project|campus wide|whole project/g,'').replace(/\b(?:buildings?|bldgs?\.?|b)\s*#?\s*0*\d+a?\b|\bmcr\b|crescent house/gi,'');
  const follow=/\b(it|its|that|this|those|them|these|there|same|they|he|she|these|his|her)\b|^(and |what about|who|when|why|how long|show me more|what else|where|which)/.test(q);
- const scheduleAsk=/\b(planned|due to start|schedule|contractor plan|p6|schedule[ds]?|gantt|starts?|starting|finishe?s?|finishing|coming up|upcoming|next|lookahead|today|week|timeline|milestones?|activities|activity|completion|critical path|float|behind|delayed|happening|on track|cutover|activation|predecessors?|successors?)\b/.test(q);
+ const scheduleAsk=wantsLookahead(q)||/\b(planned|due to start|schedule|contractor plan|p6|schedule[ds]?|gantt|starts?|starting|finishe?s?|finishing|coming up|upcoming|next|lookahead|today|week|timeline|milestones?|activities|activity|completion|critical path|float|behind|delayed|happening|on track|cutover|activation|predecessors?|successors?)\b/.test(q);
  const prevTask=last.task&&/\b(predecessors?|successors?|float|depends on|before it|after it|this activity|that activity)\b/.test(q);
 
 
+ if(isClauseQuestion(q)&&!number&&!subId&&!questionRfi&&!questionSub&&!sheetId){
+   if(sec&&!direct)return done('The requested section is absent from the indexed manual. Check the section number.');
+   if(direct?.sourcePageAudit && direct.sourcePageAudit!=='verified-heading')return done('I could not verify the requested section heading.');
+   const pages=options.pages||manualPages(sections);
+   if(!pages.length)return done('Verified manual pages are unavailable. I cannot confirm the requirement from the register or schedule.');
+   const review=clauseAnswer(q,pages,model,{workspace:w?.id,name,focus:direct});
+   if(review)return review;
+ }
  const decisionFollowup=!asked.length?startDecisionFollowup(prompt,last):null;
  if(decisionFollowup){
   const refreshed=reviewStartDecision({question:last.decisionQuestion,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
@@ -90,13 +100,13 @@ export async function answerChief(prompt,model,context={},options={}){
    const response=startDecisionFollowup(prompt,refreshed.chiefFocus);
    if(response){
     response.chiefSources=refreshed.chiefSources||[];
-    response.content+='\n\n*Rechecked against the currently loaded project records for this follow-up; linked sources are available in the evidence panel.*';
+    response.content+='\n\n*Rechecked against the currently loaded project records for this follow-up.*';
     return response;
    }
   }
   return {...decisionFollowup,content:decisionFollowup.content+'\n\n*The previous assessment could not be recalculated. Counts reflect the prior review, not a fresh verification.*'};
  }
- const decision=reviewStartDecision({question:prompt,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
+ const decision=asked.length>1||number||subId||exactTask?null:reviewStartDecision({question:prompt,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
  if(decision)return decision;
  const durationAsk=/\b(ntp|notice to proceed|period of performance|contract (?:completion|duration|end)|project (?:duration|completion|finish|end)|duration of (?:the |this )?(?:project|contract)|how long (?:is|does) (?:the |this )?(?:project|contract))\b/.test(q);
  if(durationAsk&&!asked.length&&!number&&!subId){
@@ -104,7 +114,7 @@ export async function answerChief(prompt,model,context={},options={}){
      lines.push('**'+m.name+'** · '+label(m.dueDate));add('ntp','notice','C08 notice');
    }
    if(schedule?.summary?.projectScheduledFinish)lines.push('P6 scheduled finish · '+label(schedule.summary.projectScheduledFinish)+' (schedule date, separate from the contract milestone).');
-   const manual=options.pages||await getPages();
+   const manual=options.pages||manualPages(sections);
    const s=specFor('01 00 00');
    if(s?.sourcePageAudit==='verified-heading')for(let p=s.sourcePage;p<=s.sourcePageEnd;p++){
      const quote=manual[p-1]?.match(/Period of performance is projected to be [^.]+\./i);
@@ -145,6 +155,11 @@ export async function answerChief(prompt,model,context={},options={}){
  if(number||subId||recFocus){
    const pool=number?rfiRows(all,null,'all','',today):subId?submittalRows(all):[...rfiRows(all,null,'all','',today),...submittalRows(all)];
    const r=pool.find(r=>number?+r.number===+number:subId?code(r.number)===code(subId):r.record.recordId===last.record);
+   if(r?.ambiguous||number&&pool.filter(x=>+x.number===+number).length>1)return done('Multiple records match that number. Resolve the record or revision before relying on its status.');
+   if(w&&r&&![...rfis,...subs].some(x=>x.record.recordId===r.record.recordId)){
+     if(asked.length)return done('That record exists in the project register, but I cannot tie it to '+name+'. Ask for the record project wide to check its scope.');
+     return answerResolved(prompt,model,{...context,workspace:undefined},options);
+   }
    if(!r)return done('That ID is absent from the current register. Check the number or import a newer export.');
    const d=effectiveRecord(r.record).effective;
    recordRef(r);
@@ -161,7 +176,9 @@ export async function answerChief(prompt,model,context={},options={}){
    const cited=referencedSheets(r.record,sheets);
    if(cited.length){lines.push('Named sheets · '+cited.map(s=>s.sheetNumber).join(', '));cited.forEach(sheetRef)}
    if(r.history?.length)lines.push('Previous revisions · '+r.history.map(h=>h.revision+' ('+h.data.status+')').join(', '));
-   lines.push('Procore export · row '+r.record.sourceRow);
+   if(r.record.sourceRow)lines.push('Procore export · row '+r.record.sourceRow);
+   if(r.revise)lines.push('Request the corrected revision and confirm it addresses the review comments.');
+   else if(r.open&&r.due&&r.due<today)lines.push('Follow up on the overdue '+(r.record.recordType==='rfi'?'response':'review')+' with '+(owner(r)||'the register manager')+'. Confirm any impact against the affected activity.');
    return done(null,{record:r.record.recordId,section:s?.sectionNumber});
  }
  const sheet=(sheetId&&!/^b\s?\d+$/i.test(sheetId))?sheetId:last.sheet&&follow&&!questionRfi&&!questionSub&&!sec&&!scheduleAsk?last.sheet:'';
@@ -190,43 +207,50 @@ export async function answerChief(prompt,model,context={},options={}){
    return done();
  }
  const intent=registerIntent(prompt,last);
- if(intent?.operation==='aggregate'&&!sec&&!number&&!subId){
-  const rows=intent.kind==='rfi'?rfis:subs;
-  const selectedRows=intent.status==='open'?rows.filter(r=>r.open):intent.status==='approved'?rows.filter(r=>/^approved/i.test(r.status)):intent.status==='revise'?rows.filter(r=>r.revise):intent.status==='late'?rows.filter(r=>r.open&&r.due&&r.due<today):rows;
-  const counts=new Map();
-  for(const r of selectedRows){const status=clean(r.status)||'Status unavailable';counts.set(status,(counts.get(status)||0)+1)}
-  const kindLabel=intent.kind==='rfi'?'RFI':'Submittal';
-  lines.push(`**${name} · ${kindLabel} register summary**`);
-  lines.push(`**${selectedRows.length} ${intent.status||'current'} ${intent.kind==='rfi'?'RFI':'submittal'} records** in the ${w?'building-scoped':'project-wide'} imported register${intent.status?` (out of ${rows.length} current records)`:''}.`);
-  if(selectedRows.length){
-   lines.push('**Status breakdown:**');
-   for(const [status,count] of [...counts].sort((a,b)=>b[1]-a[1]))lines.push(`- ${status}: ${count}`);
-   const needing=selectedRows.filter(r=>r.open||r.revise);
-   lines.push(`**Needing attention:** ${needing.length} open or revision-required records (based on imported statuses).`);
-   for(const r of needing.slice(0,5)){recordRef(r);lines.push('- '+line(r))}
-   if(needing.length>5)lines.push(`Showing 5 of ${needing.length} needing attention.`);
-  }else lines.push(`No matching ${intent.kind==='rfi'?'RFI':'submittal'} records are currently available in this scope. Check import and record loading before interpreting this as zero project records.`);
-  lines.push('Imported register'+(model.chiefImportDate?' · '+model.chiefImportDate:'')+'. This summarizes register status, not approval of the underlying work.');
-  if(intent.kind==='submittal'&&model.identityReview?.length)lines.push(`${model.identityReview.length} rows with unresolved IDs are excluded from the project register.`);
-  return done(null,{register:intent.kind,status:intent.status||'all'});
+ if(!w&&/\b(?:can|may|should|could)\b.{0,60}\b(?:start|begin|commence|mobilize|proceed)\b/.test(q)&&!questionSub&&!questionRfi&&!isSpec){
+   return done('Which building and work activity should I check? Include a proposed date or week so I can compare the plan with open decisions and prerequisites.');
  }
  const genericActions=/due today|due this week|past due|overdue|ball in court|outstanding|^whats open|action items|resubmit|revise and|d\/rr/.test(q);
- const ownerAsk=/who (?:has|owns|is holding|is responsible)|ball in court|by (?:owner|person)/.test(q);
+ const ownerAsk=/who (?:has|owns|is holding|is responsible|is assigned)|ball in court|by (?:owner|person)/.test(q);
  const followRows=last.register&&!questionSub&&!questionRfi&&/\b(them|those|these|ones|which are|who has|who owns|which of|how many are)\b/.test(q)&&!isSpec&&!isDrawing&&!scheduleAsk;
- if(!requiredItems&&(questionSub||questionRfi||genericActions||followRows||ownerAsk)&&!(isSpec&&!direct&&/require|shall|must|what.*submit under/.test(q)&&!genericActions)){
-   const kind=questionRfi!==questionSub?(questionRfi?'rfi':'submittal'):followRows?last.register:'both';
+ if(!requiredItems&&(intent?.operation==='aggregate'||questionSub||questionRfi||genericActions||followRows||ownerAsk)&&!(isSpec&&!direct&&/require|shall|must|what.*submit under/.test(q)&&!genericActions)){
+   const kind=questionRfi&&questionSub?'both':intent?.kind||(followRows?last.register:'both');
+   const summary=intent?.operation==='aggregate'&&kind!=='both';
    const check=/revis[eion]|resubmi|d\/rr/.test(q);
-   const status=/due today/.test(q)?'today':/due this week/.test(q)?'week':/overdue|past due|late\b/.test(q)?'late':check?'revise':ownerAsk?'open':/approved/.test(q)?'approved':/\bclosed/.test(q)?'closed':/open|pending|outstanding|ball in court|action|who has/.test(q)?'open':(followRows||/^what about/.test(q))&&last.status?last.status:'all';
-   const query=terms(topic.replace(sectionRx,'').replace(/\b(?:do we have|have we got|right now|current(?:ly)?|have been|are there|are we|to be|need to be|left|working on|being|being held|on the project|waiting on|still waiting|out there|in total|received|has been|of them|on site|need to go|due dates?|give me|see|every|everything|their|his|her|over due|pending review|per company|grouped|latest|get|tied|linked|associated|assigned|belong|belonging|across all|project[- ]wide)\b/g,'').replace(/\b(rfis?|submittals?|current|outstanding|open|closed|pending|approved|overdue|late|past due|revis(?:ed?|ions?)|resubmit(?:ted|tals?)?|resubmissions?|and|review|action items|ball in court|d\/rr|by owner|holding|responsible|for information|project wide|across|buildings|them|those|with|who has|more|about|need|where|going|back|are|still|which|ones|give|total|up|this week|count|register|log|have|there|please|any|attention|status|whose|owns|waiting|today|these|right now)\b/g,'')).filter(x=>!['assignee','owner','responsible','person','number','due','court','ball','sent','how','company','hold','oldest','urgent','item','needs','needed'].includes(x));
-   const filter=r=>{
+   const status=/due today/.test(q)?'today':/due this week/.test(q)?'week':/overdue|past due|late\b/.test(q)?'late':check?'revise':/not (?:yet )?approved|unapproved/.test(q)?'unapproved':/approved|accepted/.test(q)?'approved':/\bclosed/.test(q)?'closed':ownerAsk||/open|pending|outstanding|ball in court|action|awaiting|in review/.test(q)?'open':(followRows||/^what about/.test(q))&&last.status?last.status:'all';
+   const query=terms(topic.replace(sectionRx,'').replace(/\b(?:summary|summari[sz]e|breakdown|roll[- ]?up|snapshot|overview|status report|count of|number of|in review|awaiting|list|accepted|not yet approved|not approved|unapproved|requests? for information|us|give|need(?:s)? attention|we|of those|provide|i have|all|ever|showing|could|our|yet|report|currently|needing|now|please|see|submit(?:ted)?|is assigned|project wide|have been|marked|got)\b/g,'').replace(/\b(?:do we have|have we got|right now|current(?:ly)?|have been|are there|are we|to be|need to be|left|working on|being|being held|on the project|waiting on|still waiting|out there|in total|received|has been|of them|on site|need to go|due dates?|give me|see|every|everything|their|his|her|over due|pending review|per company|grouped|latest|get|tied|linked|associated|assigned|belong|belonging|across all|project[- ]wide)\b/g,'').replace(/\b(rfis?|submittals?|current|outstanding|open|closed|pending|approved|overdue|late|past due|revis(?:ed?|ions?)|resubmit(?:ted|tals?)?|resubmissions?|and|review|action items|ball in court|d\/rr|by owner|holding|responsible|for information|project wide|across|buildings|them|those|with|who has|more|about|need|where|going|back|are|still|which|ones|give|total|up|this week|count|register|log|have|there|please|any|attention|status|whose|owns|waiting|today|these|right now)\b/g,'')).filter(x=>!['assignee','owner','responsible','person','number','due','court','ball','sent','how','company','hold','oldest','urgent','item','needs','needed'].includes(x));
+   const topicFilter=r=>{
      const d=effectiveRecord(r.record).effective;
      if(sec&&specKey(d.specificationSection)!==specKey(sec))return false;
      if(query.length&&!query.every(k=>fold([r.title,r.number,d.description,d.responsibleParty,d.ballInCourt,d.ballInCourtCompany,d.location].join(' ')).includes(k)))return false;
-     return status==='today'?r.open&&r.due===today:status==='week'?r.open&&r.due>=today&&r.due<=shiftDate(today,6):status==='late'?r.open&&r.due&&r.due<today:status==='revise'?r.revise:status==='approved'?/^approved/i.test(r.status):status==='closed'?!r.open&&!r.revise:status==='open'?r.open:true;
+     return true;
    };
-   const rr=kind==='submittal'||status==='revise'?[]:rfis.filter(filter),ss=kind==='rfi'?[]:subs.filter(filter);
-   const found=[...rr,...ss].sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'));
-   const tag=({today:'due today',week:'due within 7 days',open:'open',late:'past due',revise:'for revision',approved:'approved',closed:'closed',all:'current'})[status]||'current';
+   if(status==='revise'&&kind==='rfi')return done('Revision status applies to the submittal register. Ask for open or closed RFIs.');
+   const pool=[...(kind==='submittal'||status==='revise'?[]:rfis),...(kind==='rfi'?[]:subs)].filter(topicFilter);
+   const unresolved=pool.filter(r=>r.ambiguous||r.unknownStatus);
+   const current=pool.filter(r=>!r.ambiguous&&!r.unknownStatus);
+   const approved=r=>/^(?:approved|approved as noted)$/i.test(r.status);
+   const filter=r=>status==='today'?r.open&&r.due===today:status==='week'?r.open&&r.due>=today&&r.due<=shiftDate(today,6):status==='late'?r.open&&r.due&&r.due<today:status==='revise'?r.revise:status==='unapproved'?(r.open||r.revise):status==='approved'?approved(r):status==='closed'?(r.isClosed||/^(closed|resolved)$/i.test(r.status)):status==='open'?r.open:true;
+   const found=current.filter(filter).sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'));
+   const rr=found.filter(r=>r.record.recordType==='rfi'),ss=found.filter(r=>r.record.recordType==='submittal');
+   const registerQuery=[...query,...(sec?[sec]:[])];
+   const tag=({today:'due today',unapproved:'open or for revision',week:'due within 7 days',open:'open',late:'past due',revise:'for revision',approved:'approved',closed:'closed',all:'current'})[status]||'current';
+   const late=found.filter(r=>r.open&&r.due&&r.due<today);
+   if(summary){
+     const title=kind==='rfi'?'RFI':'Submittal';
+     lines.push('**'+name+' · '+title+' register summary**');
+     lines.push('**'+found.length+' '+(status==='all'?'current':status==='late'?'past due':tag)+' '+(kind==='rfi'?'RFI':'submittal')+(found.length===1?' record**':' records**')+(registerQuery.length?' matching “'+registerQuery.join(' ')+'”':'')+(status==='all'?'':' out of '+current.length+' in scope')+'.');
+     const needing=found.filter(r=>r.open||r.revise);
+     if(needing.length)lines.push('**'+late.length+' past due** · '+(kind==='rfi'?'':needing.filter(r=>r.revise).length+' for revision · ')+needing.filter(r=>r.open&&!r.due).length+' open without a due date.');
+     const breakdown=new Map();
+     for(const row of found)breakdown.set(row.status,(breakdown.get(row.status)||0)+1);
+     if(found.length)lines.push('**Status breakdown**',...[...breakdown].sort((a,b)=>b[1]-a[1]).map(([label,count])=>'- '+label+' · '+count));
+     if(late.length)lines.push('Follow up with '+(owner(late[0])||'the register manager')+' on the oldest overdue item, '+title+' '+late[0].number+'.');
+     else if(needing.some(r=>r.revise))lines.push('Request revised submissions and check for a newer disposition.');
+     const sample=needing.length?needing:found;
+     for(const r of sample.slice(0,5)){recordRef(r);lines.push('- '+line(r))}
+     if(sample.length>5)lines.push('Showing 5 of '+sample.length+(needing.length?' needing attention.':' matching records.'));
+   }else{
    lines.push('**'+name+' · '+[kind!=='submittal'&&status!=='revise'?rr.length+' RFIs':'',kind!=='rfi'?ss.length+' submittals':''].filter(Boolean).join(' and ')+' '+tag+'**'+(sec?' · '+sec:'')+(query.length?' · Matching “'+query.join(' ')+'”':''));
    if(ownerAsk&&found.length){
      const counts=new Map();
@@ -235,10 +259,13 @@ export async function answerChief(prompt,model,context={},options={}){
    }
    for(const r of found.slice(0,7)){recordRef(r);lines.push('- '+line(r))}
    if(found.length>7)lines.push('Showing the first 7 by due date.');
+   }
+   if(unresolved.length)lines.push(unresolved.length+' rows excluded because the revision or status is unresolved.');
+   if(!found.length)lines.push('No matching records were verified in this import. Check the scope and latest export before concluding none exist.');
    if(w)lines.push('Building matches only. A shared specification alone does not assign a record.');
    lines.push('Imported register'+(model.chiefImportDate?' · '+model.chiefImportDate:'')+(status==='late'?' · Compared with '+label(today):''));
    if(kind!=='rfi'&&model.identityReview?.length)lines.push(model.identityReview.length+' rows with unresolved IDs are excluded from the project register.');
-   return done(null,{register:kind,status,record:found.length===1?found[0].record.recordId:null});
+   return done(null,{register:kind,status,registerQuery,record:found.length===1?found[0].record.recordId:null});
  }
 
 
@@ -271,14 +298,21 @@ export async function answerChief(prompt,model,context={},options={}){
  }
  const specFollow=last.section&&follow&&!scheduleAsk&&/\b(it|that section|this spec|that spec|that|this|its|what else|those)\b/.test(q)&&!/firestop|commission|abatement|oit|icra/.test(q);
  const scheduleTopic=topic.match(/\b(abatement|asbestos|lead|barriers?|icra|testing|commissioning|cutover|activation|demo(?:lition)?|electrical|fiber|cabling|acceptance|inspection|outages?|power|shutdown|tr build-out)\b/);
- if(!direct&&!requiredItems&&!isSpec&&!contractAsk&&(scheduleAsk||general||w&&!terms(topic).length||w&&scheduleTopic)&&!specFollow){
-   if(!schedule?.activities?.length)return done('The P6 schedule did not load. Refresh the workspace before using schedule dates.');
+ if(!direct&&!requiredItems&&!isSpec&&!contractAsk&&!/\b(?:load monitoring|load test|fire rating)\b/.test(q)&&(scheduleAsk||general||w&&!terms(topic).length||w&&scheduleTopic)&&!specFollow){
+
    const matched=t=>!scheduleTopic||fold(t.name).includes(scheduleTopic[1].replace(/s$/,'').replace('demolition','demo'));
+   if(wantsLookahead(q)){
+     const chiefMoreRows=writeLookahead({q,today,w,name,model,tasks,entries:planned(),records:all,rfis,subs,matched,lines,add,taskRef,recordRef,line,tab});
+     return {...done(),chiefMoreRows};
+   }
+   if(!schedule?.activities?.length)return done('The P6 schedule did not load. Refresh the workspace before using schedule dates.');
    const windowMatch=q.match(/next (\d+) (days?|weeks?)/);
-   const until=windowMatch?shiftDate(today,Math.min(3650,+windowMatch[1]*(windowMatch[2].startsWith('week')?7:1))):/today/.test(q)?today:/this week|next week/.test(q)?shiftDate(today,6):null;
+   const monday=shiftDate(today,-((new Date(today+'T12:00Z').getUTCDay()+6)%7));
+   const from=/next week/.test(q)?shiftDate(monday,7):today;
+   const until=windowMatch?shiftDate(today,Math.min(3650,+windowMatch[1]*(windowMatch[2].startsWith('week')?7:1))-1):/today/.test(q)?today:/this week/.test(q)?shiftDate(monday,6):/next week/.test(q)?shiftDate(monday,13):null;
    const plan=planned().filter(matched).sort(byStart);
    const allTasks=tasks.filter(matched).sort(byStart);
-   const upcoming=t=>day(t.finish||t.start)>=today&&(!until||day(t.start||t.finish)<=until);
+   const upcoming=t=>day(t.finish||t.start)>=from&&(!until||day(t.start||t.finish)<=until);
    const wantPast=/past|overdue|slip|behind|missed/.test(q);
    const critical=/critical|negative float/.test(q);
    const dated=allTasks.filter(t=>t.start||t.finish);
@@ -318,7 +352,8 @@ export async function answerChief(prompt,model,context={},options={}){
    const verified=sections.filter(s=>s.sourcePageAudit==='verified-heading'&&s.sourcePage&&s.sourcePageEnd);
    if(focus&&!verified.includes(focus))return done('The section heading is not verified. Check the IFC manual before relying on this section.');
    if(!focus&&!query.length&&!requiredItems)return done('Which requirement? Give me a section number or a topic like firestopping or OIT cutover.');
-   const pages=options.pages||await getPages();
+   const pages=options.pages||manualPages(sections);
+   if(!pages.length||focus&&!pages.slice(focus.sourcePage-1,focus.sourcePageEnd).some(Boolean))return done('The text for this section could not be verified against the page index. Check the source PDF.');
    const relevant=focus?[focus]:verified;
    if(!focus&&!isSpec&&query.length===1&&['hour','day','time','money','brief','thing','change','problem','latest','update','question','help','cost'].includes(query[0]))return done(noData);
    if(requiredItems){
@@ -336,9 +371,11 @@ export async function answerChief(prompt,model,context={},options={}){
      }
      specRef(s);return done('No separate submittal heading was found in '+s.sectionNumber+'. Check the section directly.');
    }
+   const special=clauseAnswer(q,pages,model,{workspace:w?.id,name,focus});
+   if(special)return special;
    const result=findClauses({pages,sections:relevant,query,q,focus});
    if(result.length){
-     if(/fire-rated temporary construction partitions/i.test(result[0].text))lines.push('**Check the partition location on the drawings.** The clause below ties the one-hour requirement to specific locations. It does not establish one rating for every ICRA barrier.');
+     lines.push('**Related manual passages** · I could not establish a project-specific decision from these excerpts alone.');
      for(const {s,p,text} of result){
        lines.push('### '+s.sectionNumber+' · '+s.title+' · PDF p. '+p,text);
        specRef(s,p);
@@ -363,29 +400,6 @@ function findClauses({pages,sections,query,q,focus}){
  const wordGroups=keys.map(k=>termsFor(k).map(s=>new RegExp('\\b'+s+(s.length<=3?'s?\\b':''),'i')));
  const count=s=>wordGroups.reduce((n,g)=>n+Number(g.some(r=>r.test(s))),0);
  if(!focus&&!keys.length)return [];
- // Barrier materials and temporary partitions have separate clauses. Retrieve both,
- // including the applicability language, only when the manual actually contains them.
- if(/\b(barriers?|partitions?)\b/.test(q)&&/\b(fire|rated|rating|icra|infection control)\b/.test(q)){
-   const matches=[];
-   for(const s of sections.filter(x=>/safety requirements/i.test(x.title))){
-     for(let p=+s.sourcePage;p<=+s.sourcePageEnd;p++){
-       const body=pages[p-1]||'';
-       const partition=body.match(/Install [^.]{0,60}fire-rated temporary construction partitions[^.]+\./i);
-       const materials=body.match(/Barrier Doors:.{12,225}?(?= 4\. )/i);
-       if(partition)matches.unshift({s,p,text:partition[0]});
-       if(materials)matches.push({s,p,text:materials[0]});
-     }
-   }
-   if(matches.length)return matches;
- }
- if(/working hours|work hours|hours of (?:work|operation)|after[- ]hours/.test(q)){
-   for(const s of sections.filter(s=>/general requirements/i.test(s.title))){
-     for(let p=Number(s.sourcePage);p<=s.sourcePageEnd;p++){
-       const quote=pages[p-1]?.match(/Normal working hours for this contract[^.]+\.(?: 2\. Performing on-site work[^.]+\. Requests shall[^.]+\.)?/i);
-       if(quote)return [{s,p,text:quote[0]}];
-     }
-   }
- }
  const candidates=[];
  const phrase=keys.join(' ');
  for(const s of sections){
@@ -412,7 +426,8 @@ function findClauses({pages,sections,query,q,focus}){
        const directive=/\b(shall|must|provide|submit|install|maintain|perform|allow|requires?|required|include|obtain|do not|before|prior to)\b/i.test(text);
        if(keys.length&&!hit&&!(titleHits&&directive))continue;
        if(!focus&&keys.length>1&&hit+titleHits<Math.ceil(keys.length*.55))continue;
-       if(!focus&&keys.length>1&&wordGroups.some(group=>!group.some(r=>r.test(title+' '+page))))continue;
+       if(keys.length>1&&wordGroups.some(group=>!group.some(r=>r.test(title+' '+lower))))continue;
+       if(!passageRelevant(q,keys,title,text))continue;
        let score=hit*11+titleHits*8+(exact?21:0)+(directive?7:0)+(timing&&timed?28:0)+(phrase&&lower.includes(phrase)?5:0)+(j===0?1:0);
        if(/hours?|working time/.test(q)&&/working hours|normal work hours/i.test(text))score+=32;
        if(exact&&p===Number(s.sourcePage)&&directive)score+=18;
@@ -422,7 +437,10 @@ function findClauses({pages,sections,query,q,focus}){
          const at=Math.max(0,wordGroups.flat().map(r=>lower.search(r)).filter(i=>i>=0).sort((a,b)=>a-b)[0]||0);
          text=(at>135?'…':'')+text.slice(Math.max(0,at-130));
        }
-       excerpts.push({score,text:cut(text,415),j,hit,timed});
+       const visible=cut(text,415);
+       if(!passageRelevant(q,keys,title,visible))continue;
+       if(keys.length>1&&wordGroups.some(group=>!group.some(r=>r.test(title+' '+fold(visible)))))continue;
+       excerpts.push({score,text:visible,j,hit,timed});
      }
      excerpts.sort((a,b)=>b.score-a.score||a.j-b.j);
      if(!excerpts.length)continue;
