@@ -1,3 +1,4 @@
+import {defaultWorkspaceRoute} from './workspace-start-route.js';
 import {answerChief} from './chief-workspace.js?v=chief-intent-20261228';
 import {workspaceDirectoryPage,buildingBrief} from './workspace-portfolio.js?v=20261228-ui32';
 import {activitySourceConnections} from './activity-source-connections.js?v=20261224-ui21';
@@ -774,6 +775,8 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
       history.replaceState(history.state,'',location.pathname+location.search);
     }
   }
+  const startupRoute=defaultWorkspaceRoute(location.hash);
+  if(startupRoute!==location.hash)history.replaceState(history.state,'',location.pathname+location.search+startupRoute);
   restoreRoute();
   let drawingBackState = null;
   let nextDrawingViewer = null;
