@@ -1,5 +1,6 @@
+import {startDecisionFollowup} from './chief-decision-followup.js';
 import {registerIntent} from './chief-question-intent.js';
-import {reviewStartDecision} from './chief-decision-review.js?v=decision-brief-20261228';
+import {reviewStartDecision} from './chief-decision-review.js?v=decision-followup-20261228';
 import {BEDFORD_PROJECT_MILESTONES} from './workspace-milestones.js';
 import {rfiRows, submittalRows, specKey, referencedSheets} from './project-records-view.js';
 import {effectiveRecord} from './structured-records.js';
@@ -82,6 +83,8 @@ export async function answerChief(prompt,model,context={},options={}){
  const prevTask=last.task&&/\b(predecessors?|successors?|float|depends on|before it|after it|this activity|that activity)\b/.test(q);
 
 
+ const decisionFollowup=!asked.length?startDecisionFollowup(prompt,last):null;
+ if(decisionFollowup)return decisionFollowup;
  const decision=reviewStartDecision({question:prompt,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
  if(decision)return decision;
  const durationAsk=/\b(ntp|notice to proceed|period of performance|contract (?:completion|duration|end)|project (?:duration|completion|finish|end)|duration of (?:the |this )?(?:project|contract)|how long (?:is|does) (?:the |this )?(?:project|contract))\b/.test(q);
