@@ -95,6 +95,7 @@ function projectHeader(model,today,rows) {
   const past=[...rfis,...open].filter(r=>r.due&&r.due<today).sort((a,b)=>a.due.localeCompare(b.due));
   const metric=(n,label,attrs)=>`<button ${attrs}><strong>${n}</strong><span>${label}</span>${icon('arrow')}</button>`;
   const list=(id,label,items,expanded=false)=>`<details class="mc-queue" id="${id}"${expanded?' open':''}><summary>${label} · ${items.length}</summary><div class="project-register">${items.map(r=>recordButton(r,today)).join('')||'<p>No matching records in this import.</p>'}</div></details>`;
+  const pastDuePanel=`<section class="past-due-priority" id="past-records" aria-labelledby="past-due-title"><h2 id="past-due-title">Past due records <span>${past.length}</span></h2><p>Open project records with due dates before today. Review the responsible party and current status.</p><div class="project-register">${past.map(r=>recordButton(r,today)).join('')||'<p>No past-due records in the current import.</p>'}</div></section>`;
   return `<div class="project-brief">
     ${skyline()}
     <div class="project-lead"><span>${esc(identity.number)} &nbsp; / &nbsp; ${label(today)}</span>
@@ -108,8 +109,8 @@ function projectHeader(model,today,rows) {
     ${metric(past.length,'Past due records','data-show-queue="past-records" aria-controls="past-records" aria-expanded="true"')}
     </div>
   </div>
+  ${pastDuePanel}
   <div class="project-review">
-    ${list('past-records','Past due records — review first',past,true)}
     <span class="review-label">Needs attention</span>
     <button data-overview-brief="outstanding">${controls.overdue.length} past P6 finishes to confirm ${icon('arrow')}</button>
     ${list('assigned-records','Ball in court',assigned)}
