@@ -94,7 +94,7 @@ function projectHeader(model,today,rows) {
   const assigned=[...rfis,...open,...revise].filter(r=>r.ownerLabel||r.owner).sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'));
   const past=[...rfis,...open].filter(r=>r.due&&r.due<today).sort((a,b)=>a.due.localeCompare(b.due));
   const metric=(n,label,attrs)=>`<button ${attrs}><strong>${n}</strong><span>${label}</span>${icon('arrow')}</button>`;
-  const list=(id,label,items)=>`<details class="mc-queue" id="${id}"><summary>${label} · ${items.length}</summary><div class="project-register">${items.map(r=>recordButton(r,today)).join('')||'<p>No matching records in this import.</p>'}</div></details>`;
+  const list=(id,label,items,expanded=false)=>`<details class="mc-queue" id="${id}"${expanded?' open':''}><summary>${label} · ${items.length}</summary><div class="project-register">${items.map(r=>recordButton(r,today)).join('')||'<p>No matching records in this import.</p>'}</div></details>`;
   return `<div class="project-brief">
     ${skyline()}
     <div class="project-lead"><span>${esc(identity.number)} &nbsp; / &nbsp; ${label(today)}</span>
@@ -105,10 +105,12 @@ function projectHeader(model,today,rows) {
     ${metric(rfis.length,'Open RFIs','data-register-open="rfis" data-record-filter="open"')}
     ${metric(open.length,'Open submittals','data-register-open="submittals" data-record-filter="open"')}
     ${metric(revise.length,'Revise & resubmit','data-register-open="submittals" data-record-filter="revise"')}
-    ${metric(past.length,'Past due records','data-show-queue="past-records" aria-controls="past-records" aria-expanded="false"')}
+    ${metric(past.length,'Past due records','data-show-queue="past-records" aria-controls="past-records" aria-expanded="true"')}
     </div>
   </div>
-  <div class="project-review"><span class="review-label">Needs attention</span>
+  <div class="project-review">
+    ${list('past-records','Past due records — review first',past,true)}
+    <span class="review-label">Needs attention</span>
     <button data-overview-brief="outstanding">${controls.overdue.length} past P6 finishes to confirm ${icon('arrow')}</button>
     ${list('assigned-records','Ball in court',assigned)}
     ${projectReview(records,rows,today)}
@@ -116,7 +118,6 @@ function projectHeader(model,today,rows) {
       <p>Confirm the number and revision in Procore. These rows are excluded from totals.</p>
       ${model.identityReview.map(r=>`<p><strong>${esc(r.title)}</strong> · ${esc(r.file)} row ${esc(r.row)} · ${esc(r.issue)} ${esc(r.number||'')}${r.revision?` · Rev ${esc(r.revision)}`:''} · ${esc(r.status)}</p>`).join('')}
       </details>` : ''}
-    ${list('past-records','Past due records',past)}
   </div>`;
 }
 

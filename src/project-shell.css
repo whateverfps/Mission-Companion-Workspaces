@@ -517,3 +517,8 @@
 .chief-proof button:hover,.chief-proof button:focus-visible{background:#124d3f;color:white}
 .next-chief-empty .chief-proof{justify-content:center}
 @media(max-width:760px){.next-chief-surface .next-chief-conversation{height:calc(100dvh - 200px)}.next-chief-surface .next-chief-composer,.next-chief-surface .next-chief-messages,.next-chief-surface .next-chief-header{padding:10px 12px}.next-chief-layout{gap:10px}.next-chief-history{max-height:80px}.next-chief-history-row{flex-shrink:0}.next-chief-surface .next-chief-message{padding:12px}.next-chief-surface .next-chief-header .eyebrow{display:none}}
+
+/* Keep the past-due queue first and expanded on the workspace home page. */
+.project-review #past-records{order:-1;flex-basis:100%;padding:4px 0 10px;border-bottom:1px solid var(--line)}
+.project-review #past-records summary{font-size:15px;color:#8d431d;padding:6px 0}
+.project-review #past-records .project-register{max-height:290px;overflow:auto}
