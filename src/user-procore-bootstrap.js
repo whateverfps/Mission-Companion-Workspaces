@@ -29,10 +29,10 @@ export async function restoreUserProcoreRecords({ engine, projectId = 'bedford',
     const activeIds = new Set(snapshot.records.map(r=>r.recordId));
     const records = [...byId.values()].filter(({publishedOriginal,...r}) =>
       !publishedOriginal || activeIds.has(r.recordId) || publishedOriginal !== JSON.stringify(r));
-    return {status:'ready', identityReview, published:true, records, added:updates.length, staged:snapshot.records.length};
+    return {status:'ready', identityReview, stagedAt:snapshot.stagedAt, published:true, records, added:updates.length, staged:snapshot.records.length};
   }
   const identities = new Set(existing.map(record => record.recordId));
   const additions = snapshot.records.filter(record => record.projectId === projectId && record.recordId && !identities.has(record.recordId));
   if (additions.length) await engine.saveProjectRecords(additions);
-  return { status: 'ready', identityReview, records: [...existing, ...additions], added: additions.length, staged: snapshot.records.length };
+  return { status: 'ready', identityReview, stagedAt:snapshot.stagedAt, records: [...existing, ...additions], added: additions.length, staged: snapshot.records.length };
 }

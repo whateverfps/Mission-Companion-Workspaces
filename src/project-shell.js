@@ -1,3 +1,4 @@
+import {answerChief} from './chief-workspace.js?v=chief-decision-20261228';
 import {workspaceDirectoryPage,buildingBrief} from './workspace-portfolio.js?v=20261228-ui32';
 import {activitySourceConnections} from './activity-source-connections.js?v=20261224-ui21';
 import {buildingRecordLinks} from './workspace-record-links.js?v=20261228-ui29';
@@ -14,7 +15,7 @@ import { buildSpecificationsModel, reverseDrawingLookup, withDrawingCitations } 
 import { openImportReview } from './import-review-panel.js';
 import { loadStructuredRecords } from './structured-records.js';
 import { loadAuthoritativeProjectRecords } from './project-record-store.js';
-import { restoreUserProcoreRecords } from './user-procore-bootstrap.js?v=20261228-ui32';
+import { restoreUserProcoreRecords } from './user-procore-bootstrap.js?v=20261228-chief2';
 import { analyzeRfiRegister, filterRfiEntries, exportRfiRegisterCsv } from './rfi-register-intelligence.js';
 import { workspaceRfiLinks } from './workspace-rfi-links.js?v=20261228-ui29';
 import { searchP6Activities, scheduleWorkspaceActivities, p6ActivityRelationships } from './p6-schedule-model.js?v=20261228-ui29';
@@ -138,7 +139,8 @@ function sectionPage(model,selected) {
   const rfis=questionRows(model.records).filter(r=>specKey(effectiveRecord(r.record).effective.specificationSection)===specKey(s.sectionNumber));
   const sheetLinks=new Map(selected.reverse.filter(link=>link.origin==='pdf-citation').map(link=>[link.sheetNumber,link]));
   const sheets=[...new Set(selected.reverse.map(r=>r.sheetNumber))].filter(sheet=>model.drawings.records.some(d=>d.sheetNumber===sheet));
-  const specPdfPage = Number(s.sourcePage);
+  const target=Number(selected.chiefPage);
+  const specPdfPage = Number.isInteger(target)&&target>=Number(s.sourcePage)&&target<=Number(s.sourcePageEnd)?target:Number(s.sourcePage);
   const pdfPageLink = Number.isInteger(specPdfPage) && specPdfPage > 0 && s.sourcePageProvenance==='canonical-index' && s.sourcePageAudit==='verified-heading'
     ? `project-documents/bedford/drawings/518-22-700.Bedford.MA.EHRM.Specifications.IFC.20260413.pdf#page=${specPdfPage}` : '';
   const source=s.sourcePageAudit==='needs-review'?'':s.indexedContent;
@@ -146,7 +148,7 @@ function sectionPage(model,selected) {
     <button data-desk-back>← Back</button><p class="eyebrow">Specification · ${esc(s.sectionNumber)}</p>
     <h1>${esc(s.title)}</h1>
     ${s.sourcePageAudit!=='verified-heading'?`<p class="next-muted"><strong>Source page not verified:</strong> ${esc(s.sectionNumber)} has no confirmed section heading at the indexed page. PDF section shortcut withheld pending correction.</p>`:''}
-    ${pdfPageLink?`<p>Indexed source PDF · page ${esc(specPdfPage)}${s.sourcePageEnd?`–${esc(s.sourcePageEnd)}`:''}. Page ranges are index-derived; verify the clause against the original PDF.</p><p><a class="next-spec-source-link" href="${esc(pdfPageLink)}" target="_blank" rel="noopener">Open original specification at indexed page ${esc(specPdfPage)} ↗</a></p><details class="next-spec-pdf" open><summary>Original specification PDF · section starting page</summary><iframe title="Specification section ${esc(s.sectionNumber)} source PDF" loading="lazy" src="${esc(pdfPageLink)}" width="100%" height="650"></iframe></details>`:s.sourcePage?`<p>Indexed start page ${esc(s.sourcePage)} (unverified source mapping)</p>`:''}
+    ${pdfPageLink?`<p>Indexed source PDF · page ${esc(specPdfPage)}${s.sourcePageEnd?`–${esc(s.sourcePageEnd)}`:''}. Page ranges are index-derived; verify the clause against the original PDF.</p><p><a class="next-spec-source-link" href="${esc(pdfPageLink)}" target="_blank" rel="noopener">Open original specification at indexed page ${esc(specPdfPage)} ↗</a></p><details class="next-spec-pdf" open><summary>Original specification PDF · page ${esc(specPdfPage)}</summary><iframe title="Specification section ${esc(s.sectionNumber)} source PDF" loading="lazy" src="${esc(pdfPageLink)}" width="100%" height="650"></iframe></details>`:s.sourcePage?`<p>Indexed start page ${esc(s.sourcePage)} (unverified source mapping)</p>`:''}
     ${sheets.length?`<details><summary>Related sheets (${sheets.length})</summary>${sheets.map(sheet=>`<button data-drawing="${esc(sheet)}">${esc(sheet)} · ${sheetLinks.has(sheet)?'Cited on p. '+esc(sheetLinks.get(sheet).pageNumber):'Suggested'}</button>`).join('')}</details>`:''}
     ${subs.length||rfis.length?`<details><summary>Project records citing this section (${subs.length+rfis.length})</summary>${[...rfis,...subs].map(r=>recordButton(r)).join('')}</details>`:''}
     <div class="next-specification-reader">${source?`<pre>${esc(source)}</pre>`:'<p>Indexed specification text is not available for this section.</p>'}</div>
@@ -563,6 +565,15 @@ function chiefEvidenceMarkup(message) {
 
 function chiefMessageMarkup(item) {
   if (item.role === 'user') return `<p>${esc(item.content || '')}</p>`;
+  if(item.chiefSources){
+    const buttons=item.chiefSources.map(({kind,id,title,page})=>{
+      if(kind==='ntp')return '<a target="_blank" rel="noopener" href="project-documents/bedford/drawings/C08 - Notice to Proceed Sawtooth - EHRM Upgrades Bedford MA.pdf">Open C08 notice ↗</a>';
+      const key={record:'record',task:'linked-task',spec:'spec',sheet:'chief-drawing',plan:'chief-plan'}[kind];
+      const attrs=key?`data-${key}="${esc(id)}"`:`data-chief-tab="${esc(kind)}" data-chief-target="${esc(id)}"`;
+      return `<button type="button" ${attrs} data-chief-page="${Number(page)||''}">${esc(title)} ↗</button>`;
+    }).join('');
+    return `<div class="next-chief-answer">${renderChiefText(item.content)}</div>${buttons?`<div class="chief-proof"><strong>Open source</strong>${buttons}</div>`:''}`;
+  }
   const structured = chiefStructuredMarkup(item.specificationAnswer);
   return structured || `<div class="next-chief-answer"><h3>Answer / findings</h3>${renderChiefText(item.content || '')}</div>${chiefEvidenceMarkup(item)}`;
 }
@@ -596,7 +607,7 @@ function page(model, active = 'workspaces', selected = {}) {
     const activeConversation = engine.activeConversation();
     const history = engine.conversations().map(item => `<div class="next-chief-history-row"><button type="button" class="next-chief-history-item ${item.conversationId === activeConversation?.conversationId ? 'active' : ''}" data-chief-conversation="${esc(item.conversationId)}"><strong>${esc(item.title || item.messages?.find(message => message.role === 'user')?.content?.slice(0, 52) || 'New conversation')}</strong><small>${item.messages?.length || 0} messages</small></button><button type="button" class="next-chief-delete" data-chief-delete="${esc(item.conversationId)}" aria-label="Delete conversation: ${esc(item.title || 'New conversation')}">Delete</button></div>`).join('');
     const attachments = selected.chiefAttachments || [];
-    return `<main class="next-main next-chief-surface"><div class="next-chief-layout"><aside class="next-chief-history"><div class="next-chief-history-heading"><h2>Conversation History</h2><button type="button" class="next-chief-clear" data-chief-clear>Clear all</button></div><button type="button" class="next-chief-new" data-chief-new>+ New Chat</button>${history || '<p class="next-muted">No saved conversations.</p>'}</aside><section class="next-chief-conversation"><header class="next-chief-header"><div><p class="eyebrow">Chief</p><h1>Chief</h1><p>Project intelligence for ${esc(model.identity.name)}</p>${selected.workspaceContext ? `<p class="next-chief-context">${esc(selected.workspaceContext)}</p>` : ''}</div><span class="next-chief-mode">Source Evidence</span></header><section class="next-chief-messages" aria-label="Chief conversation">${messages.map(item => `<article class="next-chief-message ${item.role === 'user' ? 'user' : 'assistant'}"><strong>${item.role === 'user' ? 'You' : 'Chief'}</strong>${chiefMessageMarkup(item)}<button type="button" data-chief-copy="${esc(item.id || '')}">Copy</button></article>`).join('') || '<div class="next-chief-empty"><h2>Chief</h2><p>Project intelligence for Bedford Veterans Affairs Hospital.</p><p>Ask about drawings, specifications, buildings, schedule, submittals, or other indexed project knowledge.</p></div>'}</section><form data-next-chief-form class="next-chief-composer"><textarea name="prompt" rows="3" placeholder="Ask Chief about your project…" autocomplete="off"></textarea><div class="next-chief-composer-actions"><label class="next-chief-attach">📎<input type="file" multiple data-chief-attachment hidden><span>Attach to chat</span></label><button type="submit" ${selected.chiefSubmitting ? 'disabled' : ''}>${selected.chiefSubmitting ? 'Thinking…' : 'Ask Chief'}</button></div><div class="next-chief-attachments" data-chief-attachments>${attachments.map(item => `<span>${esc(item.name)} · metadata only</span>`).join('')}</div></form></section></div></main>`;
+    return `<main class="next-main next-chief-surface"><div class="next-chief-layout"><aside class="next-chief-history"><div class="next-chief-history-heading"><h2>Conversation History</h2><button type="button" class="next-chief-clear" data-chief-clear>Clear all</button></div><button type="button" class="next-chief-new" data-chief-new>+ New Chat</button>${history || '<p class="next-muted">No saved conversations.</p>'}</aside><section class="next-chief-conversation"><header class="next-chief-header"><div><p class="eyebrow">Mission Companion</p><h1>Chief</h1>${selected.workspaceContext ? `<p class="next-chief-context">${esc(selected.workspaceContext)}</p>` : ''}</div><span class="next-chief-mode">Project records</span></header><section class="next-chief-messages" aria-label="Chief conversation">${messages.map(item => `<article class="next-chief-message ${item.role === 'user' ? 'user' : 'assistant'}"><strong>${item.role === 'user' ? 'You' : 'Chief'}</strong>${chiefMessageMarkup(item)}<button type="button" data-chief-copy="${esc(item.id || '')}">Copy</button></article>`).join('') || '<div class="next-chief-empty"><h2>What needs your attention?</h2><p>Ask about a building, record, sheet or specification.</p><div class="chief-proof"><button data-chief-example="What is coming up for Building 61?">Building 61 lookahead</button><button data-chief-example="Which RFIs are open project wide?">Open RFIs</button><button data-chief-example="What spec does 62P-101 cite?">Trace a sheet</button><button data-chief-example="How many days are allowed for OIT cutover?">OIT cutover allowance</button></div></div>'}</section><form data-next-chief-form class="next-chief-composer"><textarea name="prompt" rows="2" placeholder="Ask Chief about your project or follow up on the last answer…" autocomplete="off"></textarea><div class="next-chief-composer-actions"><label class="next-chief-attach">📎<input type="file" multiple data-chief-attachment hidden><span>Attach to chat</span></label><button type="submit" ${selected.chiefSubmitting ? 'disabled' : ''}>${selected.chiefSubmitting ? 'Thinking…' : 'Ask Chief'}</button></div><div class="next-chief-attachments" data-chief-attachments>${attachments.map(item => `<span>${esc(item.name)} · metadata only</span>`).join('')}</div></form></section></div></main>`;
   }
   if (active === 'workspaces' && selected.workspace) return buildingWorkspacePage(model, selected);
   if (active === 'workspaces'||active==='overview') return model.directoryHtml?.() || workspaceDirectoryPage(model);
@@ -682,6 +693,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
   let structuredRecords = await loadAuthoritativeProjectRecords({ engine, projectId });
   try {
     const restored = await restoreUserProcoreRecords({ engine, projectId, baseURI: document.baseURI });
+    model.chiefImportDate = restored.stagedAt;
     model.identityReview = restored.identityReview || [];
     if (restored.published) structuredRecords = restored.records;
     else if (restored.added) structuredRecords = await loadAuthoritativeProjectRecords({ engine, projectId });
@@ -734,6 +746,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
   // Recompute from the accepted records loaded in this session, so a subsequent
   // Procore import cannot silently leave a stale static building crosswalk onscreen.
   model.recordEvidenceReport={source:'Accepted project records currently loaded (snapshot, not live Procore)',buildings:Object.fromEntries(model.workspaces.map(workspace=>[String(workspace.buildingId).toUpperCase(),buildingRecordLinks(workspace,structuredRecords,canonicalSpecificationSections)]))};
+  model.chiefLinks=relationships;
   model.workspaceConnections = Object.fromEntries(model.workspaces.map(workspace => [workspace.id, buildBuildingWorkspaceKnowledge({ workspace, documents: documentsModel.records, records: structuredRecords, drawings: drawingsModel.records, specifications: specificationsModel.records, drawingRelationships: relationships, milestones: model.milestones, canonicalSections: canonicalSpecificationSections })]));
   window.__MC_OPEN_NEXT_IMPORT__ = () => openImportReview({ projectId: project.manifest?.project?.id || 'bedford', libraryId: engine.state().activeLibrary, onAccepted: () => window.location.reload() });
   let active = 'workspaces';
@@ -826,6 +839,10 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
     </div>`;
     if(active==='drawing-detail')void mountNextDrawingViewer();
     if(home)filterPortfolio(true);
+    if(active==='chief'){
+      const stream=root().querySelector('.next-chief-messages');
+      if(stream)stream.scrollTop=stream.scrollHeight;
+    }
   };
   const openNextDrawing = drawing => { if (!drawing) return; drawingBackState = deskState(); const set = drawingsModel.records.filter(item => drawing.sourceFileName ? item.sourceFileName===drawing.sourceFileName : item.buildingId===drawing.buildingId).sort((a, b) => Number(a.pageNumber || a.pdfPageNumber || 0) - Number(b.pageNumber || b.pdfPageNumber || 0)); const index = Math.max(0, set.findIndex(item => item.sheetNumber === drawing.sheetNumber)); selected = { drawing, drawingRelationships: relationshipsForDrawing(relationships, drawing.sheetNumber), drawingSet: set, sheetIndex: index, sheetCount: set.length }; active = 'drawing-detail'; render(); window.scrollTo(0,0); };
   function deskState() {
@@ -860,6 +877,19 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
     const b=event.target.closest('button');
     if(!b)return;
     const d=b.dataset;
+    if(d.chiefTab){
+      const workspace=model.workspaces.find(w=>w.id===d.chiefTarget);
+      if(workspace){active='workspaces';selected={workspace,workspaceSection:d.chiefTab,p6Display:'gantt',p6GanttFit:'all'};showDesk()}
+      event.stopImmediatePropagation();return;
+    }
+    if(d.chiefPlan){
+      selected={scheduleArea:d.chiefPlan,planOrigin:deskState()};active='schedule';showDesk();
+      root().querySelectorAll('.simple-plan details').forEach(panel=>{if(panel.querySelector('.plan-row'))panel.open=true});
+      event.stopImmediatePropagation();return;
+    }
+    if(d.chiefExample){
+      const input=root().querySelector('[data-next-chief-form] textarea');input.value=d.chiefExample;input.form.requestSubmit();event.stopImmediatePropagation();return;
+    }
     if(d.showQueue){
       const group=document.getElementById(d.showQueue);
       if(group){group.open=!group.open;b.setAttribute('aria-expanded',String(group.open));if(group.open)group.scrollIntoView({block:'nearest'});}
@@ -922,7 +952,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
         selected={specification:{sectionNumber:number,title:'Section not indexed'},returnTo:deskState(),reverse:[]};
         active='specifications';showDesk();event.stopImmediatePropagation();return;
       }
-      selected={specification,returnTo:deskState(),reverse:reverseDrawingLookup(relationships,specification.sectionNumber)};
+      selected={specification,chiefPage:d.chiefPage,returnTo:deskState(),reverse:reverseDrawingLookup(relationships,specification.sectionNumber)};
       active='specifications';showDesk();
     }else if(d.workspaceSection){
       if(d.workspaceSection!==selected.workspaceSection){selected.registerFilter='all';selected.registerQuery='';selected.onlyDirect=false;}
@@ -952,9 +982,9 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
     const overviewDestination = event.target.closest('[data-overview-destination]');
     if (overviewDestination) { const destination = overviewDestination.dataset.overviewDestination; active = ['submittals', 'rfis'].includes(destination) ? 'project-knowledge' : destination; selected = destination === 'submittals' ? { knowledgeScope: 'submittals', knowledgeResults: submittalKnowledgeResults(registerRecords) } : destination === 'rfis' ? { knowledgeScope: 'rfis', knowledgeResults: rfiKnowledgeResults(registerRecords) } : destination === 'schedule' ? {scheduleArea:'all',p6Display:'list'} : {}; render(); event.stopImmediatePropagation(); return; }
     const newChat = event.target.closest('[data-chief-new]');
-    if (newChat) { engine.createConversation({ projectId }); active = 'chief'; selected = {}; render(); root().querySelector('[data-next-chief-form] textarea')?.focus(); event.stopImmediatePropagation(); return; }
+    if (newChat) { engine.createConversation({ projectId }); active = 'chief'; selected = {chiefFocus:{workspace:selected.chiefFocus?.workspace},workspaceContext:model.workspaces.find(w=>w.id===selected.chiefFocus?.workspace)?.name||'Project wide'}; render(); root().querySelector('[data-next-chief-form] textarea')?.focus(); event.stopImmediatePropagation(); return; }
     const conversation = event.target.closest('[data-chief-conversation]');
-    if (conversation) { engine.activateConversation(conversation.dataset.chiefConversation); active = 'chief'; selected = {}; render(); event.stopImmediatePropagation(); return; }
+    if (conversation) { engine.activateConversation(conversation.dataset.chiefConversation); active='chief';selected={workspaceContext:engine.activeConversation()?.messages?.at(-1)?.chiefScope||'Project wide'}; render(); event.stopImmediatePropagation(); return; }
     const chiefDrawing = event.target.closest('[data-chief-drawing]');
     if (chiefDrawing) { openNextDrawing(drawingsModel.records.find(item => item.sheetNumber === chiefDrawing.dataset.chiefDrawing)); event.stopImmediatePropagation(); return; }
     const chiefDrawingScope = event.target.closest('[data-chief-drawing-scope]');
@@ -963,7 +993,14 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
     if (chiefSpec) { const specification = specificationsModel.records.find(item => item.sectionNumber === chiefSpec.dataset.chiefSpec) || { sectionNumber: chiefSpec.dataset.chiefSpec, title: 'Specification section' }; active = 'specifications'; selected = { specification, reverse: reverseDrawingLookup(relationships, chiefSpec.dataset.chiefSpec) }; render(); event.stopImmediatePropagation(); return; }
     const copy = event.target.closest('[data-chief-copy]');
     if (copy) { const message = engine.activeConversation()?.messages?.find(item => item.id === copy.dataset.chiefCopy); if (message?.content && navigator.clipboard) navigator.clipboard.writeText(message.content); event.stopImmediatePropagation(); return; }
-    const chief = event.target.closest('[data-chief]'); if (!chief) return; active = 'chief'; selected = { workspaceContext: selected.workspace?.name || chief.dataset.chief || '' }; render(); event.stopImmediatePropagation();
+    const chief=event.target.closest('[data-chief]');if(!chief)return;
+    if(active!=='chief'){
+      const w=selected.workspace || selected.returnTo?.selected?.workspace;
+      const focus={workspace:w?.id,record:chief.dataset.chiefRecord||selected.record?.recordId,sheet:selected.drawing?.sheetNumber,section:selected.specification?.sectionNumber,task:selected.p6ActivityId};
+      selected={chiefFocus:focus,workspaceContext:[w?.name,focus.sheet,focus.section,focus.task,selected.record?.sourceRecordId].filter(Boolean).join(' · ')||'Project wide'};
+      active='chief';showDesk();
+    }
+    root().querySelector('[data-next-chief-form] textarea')?.focus({preventScroll:true});event.stopImmediatePropagation();
   });
   render();
   root().addEventListener('submit', async event => {
@@ -1038,7 +1075,30 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
       return;
     }
     const chiefForm = event.target.closest('[data-next-chief-form]');
-    if (chiefForm) { event.preventDefault(); const input = chiefForm.querySelector('[name="prompt"]'); const value = input?.value.trim(); if (!value || chiefSubmitting) return; chiefSubmitting = true; render(); try { await engine.ask(value, engine.state().settings.mode || 'offline'); } finally { chiefSubmitting = false; } active = 'chief'; selected = {}; render(); return; }
+    if(chiefForm){
+      event.preventDefault();
+      const value=chiefForm.elements.prompt.value.trim();
+      if(!value||chiefSubmitting)return;
+      const conversation=engine.ensureActiveConversation({projectId}).conversation;
+      const id=conversation.conversationId;
+      const context=selected.chiefFocus||conversation.messages.at(-1)?.chiefFocus||{};
+      chiefSubmitting=true;
+      engine.appendConversationMessage({role:'user',content:value},id);render();
+      let result;
+      try{
+        result=await answerChief(value,runtimeModel(),context);
+      }catch(error){
+        console.error('Workspace answer unavailable',error);
+        result={content:'I could not read the project source. Refresh and try again.',chiefSources:[],chiefFocus:context};
+      }finally{chiefSubmitting=false}
+      if(engine.conversations().some(c=>c.conversationId===id))engine.appendConversationMessage({role:'assistant',...result},id);
+      if(active==='chief'&&engine.activeConversation()?.conversationId===id){
+        selected={chiefFocus:result.chiefFocus,workspaceContext:result.chiefScope||selected.workspaceContext};
+        render();
+        root().querySelector('[data-next-chief-form] textarea')?.focus({preventScroll:true});
+      }
+      return;
+    }
     const corpusSearch = event.target.closest('[data-corpus-search]');
     if (corpusSearch) { event.preventDefault(); const query = corpusSearch.querySelector('[name="query"]')?.value || ''; const name = corpusSearch.dataset.corpusSearch; selected = { ...selected, ...(name.includes('drawing') || name === 'sheetNumber' ? (name.startsWith('workspace') ? { workspaceDrawingQuery: query } : { drawingQuery: query }) : (name.startsWith('workspace') ? { workspaceSpecificationQuery: query } : { specificationQuery: query })) }; render(); return; }
     const form = event.target.closest('[data-knowledge-search-form]');
