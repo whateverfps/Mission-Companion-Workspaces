@@ -87,3 +87,19 @@ test('every remaining P6 row is available and source follow-ups do not duplicate
  const sources=await ask('Show sources',result.chiefFocus,m);
  assert.deepEqual(sources.chiefMoreRows,[]);
 });
+test('a busy week shows all contractor starts, flags acceptance conflict, separates due buckets and keeps P6 drill-down',async()=>{
+ const activities=Array.from({length:12},(_,i)=>({id:'BFV.61.'+i,name:'Scheduled '+i,start:'2027-01-04',finish:'2027-01-05'}));
+ activities.push({id:'BFV.61.Qc-1',name:'VA Final Acceptance',start:'2027-01-09',finish:'2027-01-09'});
+ const plan=[...Array.from({length:9},(_,i)=>({name:'Other work '+i,building:'62',row:i+3,start:'2027-01-04',finish:'2027-01-07'})),...lookahead.activities];
+ const open={recordId:'rfi',recordType:'rfi',normalized:{rfiNumber:'12',status:'Open',dueDate:'2027-01-17'}};
+ const m={...model,records:[...records,open],p6Schedule:{activities},contractorLookahead:{activities:plan}};
+ const result=await ask('Give me a three-week lookahead.',{},m);
+ const weeks=result.content.split('### Week');
+ assert.match(weeks[0],/Check sequence · Building 61/);
+ assert.match(weeks[0],/final acceptance Jan 9.*through Jan 11/);
+ assert.match(weeks[2],/Start lead abatement.*Jan 8/);
+ assert.doesNotMatch(weeks[2],/Scheduled 1/);
+ assert.match(result.content,/1 already overdue · 1 due during/);
+ assert.equal(result.chiefMoreRows.find(g=>g.source==='P6'&&g.week===2).rows.length,13);
+ assert.ok(result.chiefSources.some(s=>s.id==='BFV.61.Qc-1'));
+});
