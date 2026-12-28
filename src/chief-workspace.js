@@ -84,7 +84,18 @@ export async function answerChief(prompt,model,context={},options={}){
 
 
  const decisionFollowup=!asked.length?startDecisionFollowup(prompt,last):null;
- if(decisionFollowup)return decisionFollowup;
+ if(decisionFollowup){
+  const refreshed=reviewStartDecision({question:last.decisionQuestion,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
+  if(refreshed){
+   const response=startDecisionFollowup(prompt,refreshed.chiefFocus);
+   if(response){
+    response.chiefSources=refreshed.chiefSources||[];
+    response.content+='\n\n*Rechecked against the currently loaded project records for this follow-up; linked sources are available in the evidence panel.*';
+    return response;
+   }
+  }
+  return {...decisionFollowup,content:decisionFollowup.content+'\n\n*The previous assessment could not be recalculated. Counts reflect the prior review, not a fresh verification.*'};
+ }
  const decision=reviewStartDecision({question:prompt,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
  if(decision)return decision;
  const durationAsk=/\b(ntp|notice to proceed|period of performance|contract (?:completion|duration|end)|project (?:duration|completion|finish|end)|duration of (?:the |this )?(?:project|contract)|how long (?:is|does) (?:the |this )?(?:project|contract))\b/.test(q);
