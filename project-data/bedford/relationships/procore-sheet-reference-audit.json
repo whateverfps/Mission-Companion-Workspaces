@@ -1,0 +1,41 @@
+{
+  "source": "Procore CSV 2026-12-22",
+  "recordCount": 138,
+  "sheetCount": 1391,
+  "matches": [
+    {
+      "recordId": "bedford:rfi:33",
+      "recordType": "rfi",
+      "sourceDocumentId": "user-procore:rfi_list.csv",
+      "sourceRow": 9,
+      "sheetNumber": "61A-401",
+      "relationship": "exact-sheet-token-in-record-text; requires context review"
+    },
+    {
+      "recordId": "bedford:rfi:23",
+      "recordType": "rfi",
+      "sourceDocumentId": "user-procore:rfi_list.csv",
+      "sourceRow": 18,
+      "sheetNumber": "MCRA-400",
+      "relationship": "exact-sheet-token-in-record-text; requires context review"
+    },
+    {
+      "recordId": "bedford:rfi:4",
+      "recordType": "rfi",
+      "sourceDocumentId": "user-procore:rfi_list.csv",
+      "sourceRow": 33,
+      "sheetNumber": "61A-401",
+      "relationship": "exact-sheet-token-in-record-text; requires context review"
+    },
+    {
+      "recordId": "bedford:rfi:1",
+      "recordType": "rfi",
+      "sourceDocumentId": "user-procore:rfi_list.csv",
+      "sourceRow": 35,
+      "sheetNumber": "MCRCG101",
+      "relationship": "exact-sheet-token-in-record-text; requires context review"
+    }
+  ],
+  "recordsWithMatches": 4,
+  "warning": "Exact sheet tokens are not proof that the entire record governs that sheet. No record-to-P6 relationship inferred."
+}

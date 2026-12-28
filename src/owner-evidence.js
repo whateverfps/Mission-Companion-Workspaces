@@ -1,0 +1,6 @@
+// Discovery suggestions, never claims of governing requirements.
+const words=s=>new Set(String(s||'').toLowerCase().match(/[a-z0-9]{4,}/g)||[]);
+const ignore=new Set(['building','general','notes','plan','level','construction','start','submit','meeting','installation','preparatory']);
+export function drawingCandidates(activity,sheets,limit=5){const terms=[...words(activity.name)].filter(t=>!ignore.has(t));return (sheets||[]).map(sheet=>{const title=words(sheet.sheetTitle);const shared=terms.filter(t=>title.has(t));return {...sheet,shared,score:shared.length};}).filter(s=>s.score).sort((a,b)=>b.score-a.score||a.pdfPageNumber-b.pdfPageNumber).slice(0,limit);}
+export function evidenceCompleteness(row){return {scheduleLink:'Unverified',fieldProgress:'Unverified',submittalPrerequisites:'Unverified',drawingRelevance:'Suggested only',specificationRequirements:'Not linked',lookaheadSource:'Available',readyToProceed:false};}
+export function specificationCandidates(activity,sections,limit=6){const terms=[...words(activity.name)].filter(t=>!ignore.has(t));return (sections||[]).map(section=>{const title=words(section.sectionTitle);const shared=terms.filter(t=>title.has(t));return {...section,shared,score:shared.length};}).filter(s=>s.score).sort((a,b)=>b.score-a.score||a.startPdfPage-b.startPdfPage).slice(0,limit);}

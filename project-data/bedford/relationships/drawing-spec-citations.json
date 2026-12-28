@@ -1,0 +1,6025 @@
+{
+  "version": 1,
+  "buildings": [
+    {
+      "buildingId": "1",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B01.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "01G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "01G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "01G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "01G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "01H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "01A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "01A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "01A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "01A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "01A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "01A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "01IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "01IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "01IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "01IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "01M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "01M-101",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "01M-101",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "01T-001",
+          "pageNumber": 33,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "01T-701",
+          "pageNumber": 46,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "01A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "01M-801",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "10",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B10.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "10G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "10G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "10G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "10G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "10H-102",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "10A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "10A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "10A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "10A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "10A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "10IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "10IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "10IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "10IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "10M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "10M-100",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "10M-100",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "10M-101",
+          "pageNumber": 19,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "10M-101",
+          "pageNumber": 19,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "10M-701",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "10T-001",
+          "pageNumber": 35,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "10T-701",
+          "pageNumber": 47,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "10A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "10M-801",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "12",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B12.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "12G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "12G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "12G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "12G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "12T-001",
+          "pageNumber": 6,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        }
+      ],
+      "unindexed": [],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "13",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B13.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "13G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "13G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "13G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "13G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "13H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "13H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "13A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "13A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "13A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "13A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "13A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "13A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "13IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "13IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "13IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "13IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "13M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "13M-101",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "13M-101",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "13M-701",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "13T-001",
+          "pageNumber": 32,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "13T-701",
+          "pageNumber": 42,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "13A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "13M-801",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "14",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B14.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "14G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "14G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "14G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "14G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "14H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "14H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "14A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "14A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "14A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "14A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "14A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "14A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "14IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "14IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "14IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "14IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "14M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "14M-101",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "14M-101",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "14M-701",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "14T-001",
+          "pageNumber": 31,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "14T-701",
+          "pageNumber": 42,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "14A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "14M-801",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "15",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B15.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "15G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "15G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "15G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "15G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "15H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "15H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "15A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "15A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "15A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "15A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "15A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "15IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "15IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "15IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "15IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "15M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "15M-101",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "15M-101",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "15M-701",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "15T-001",
+          "pageNumber": 32,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "15T-701",
+          "pageNumber": 43,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "15A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "15M-801",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "16",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B16.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "16G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "16G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "16G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "16G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "16A-400",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "16A-400",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "16A-400",
+          "pageNumber": 7,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "16A-400",
+          "pageNumber": 7,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "16A-400",
+          "pageNumber": 7,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "16A-512",
+          "pageNumber": 9,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "16IN101",
+          "pageNumber": 11,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "16IN101",
+          "pageNumber": 11,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "16IN101",
+          "pageNumber": 11,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "16IN101",
+          "pageNumber": 11,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "16M-001",
+          "pageNumber": 16,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "16M-100",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "16M-100",
+          "pageNumber": 17,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "16T-001",
+          "pageNumber": 30,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "16T-701",
+          "pageNumber": 41,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "16A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "16M-801",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "17-29",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B17_29.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "17_29G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "17_29G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "17_29G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "17_29H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "17_29H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "17_29A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "17_29A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "17_29A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "17_29A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "17_29A-512",
+          "pageNumber": 9,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "17_29IN101",
+          "pageNumber": 11,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "17_29IN101",
+          "pageNumber": 11,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "17_29IN101",
+          "pageNumber": 11,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "17_29IN101",
+          "pageNumber": 11,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "17_29M-001",
+          "pageNumber": 16,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "17_29M-101",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "17_29M-101",
+          "pageNumber": 17,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "17_29T-001",
+          "pageNumber": 32,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "17_29T-701",
+          "pageNumber": 43,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "17_29A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "17_29M-801",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "18",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B18.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "18G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "18G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "18G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "18G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "18H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "18H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "18A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "18A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "18A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "18A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "18A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "18IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "18IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "18IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "18IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "18M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "18M-100",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "18M-100",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "18T-001",
+          "pageNumber": 32,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "18T-701",
+          "pageNumber": 44,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "18A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "18M-801",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "2",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B02.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "02G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "02G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "02G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "02G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "02A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "02A-402",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "02A-402",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "02A-402",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "02A-402",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "02A-402",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "02A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "02IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "02IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "02IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "02IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "02M-001",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "02M-101",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "02M-101",
+          "pageNumber": 21,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "02M-102",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "02M-102",
+          "pageNumber": 22,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "02M-103",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "02M-103",
+          "pageNumber": 23,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "02M-401",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "02M-401",
+          "pageNumber": 24,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "02T-001",
+          "pageNumber": 44,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "02T-701",
+          "pageNumber": 60,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "02A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "02M-801",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "20",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B20.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "20G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "20G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "20G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "20G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "20A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "20A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "20T-001",
+          "pageNumber": 13,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "20T-701",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "20A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "21-19",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B21_19.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "21_19G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "21_19G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "21_19G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "21_19A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "21_19A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "21_19M-001",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "21_19M-101",
+          "pageNumber": 9,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "21_19M-101",
+          "pageNumber": 9,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "21_19T-001",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "21_19T-701",
+          "pageNumber": 35,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "21_19A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "21_19M-801",
+          "pageNumber": 12,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "22",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B22.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "22G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "22G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "22G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "22G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "22A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "22A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "22T-001",
+          "pageNumber": 14,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "22T-701",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "22A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "3",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B03.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "03G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "03G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "03G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "03G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "03A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "03IN101",
+          "pageNumber": 8,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "03IN101",
+          "pageNumber": 8,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "03M-001",
+          "pageNumber": 13,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "03M-100",
+          "pageNumber": 14,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "03M-100",
+          "pageNumber": 14,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "03M-101",
+          "pageNumber": 15,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "03M-101",
+          "pageNumber": 15,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "03T-001",
+          "pageNumber": 31,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "03T-701",
+          "pageNumber": 46,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "03A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "03M-801",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "33",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B33.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "33G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "33G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "33G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "33G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "33A-400",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "33A-400",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "33T-001",
+          "pageNumber": 14,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "33T-701",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "33A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "4",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B04.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "04G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "04G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "04G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "04G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "04H-100",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "04H-101",
+          "pageNumber": 7,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "04A-400",
+          "pageNumber": 9,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "04A-400",
+          "pageNumber": 9,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "04A-400",
+          "pageNumber": 9,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "04A-400",
+          "pageNumber": 9,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "04A-512",
+          "pageNumber": 12,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "04IN101",
+          "pageNumber": 14,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "04IN101",
+          "pageNumber": 14,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "04IN101",
+          "pageNumber": 14,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "04IN101",
+          "pageNumber": 14,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "04M-001",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "04M-100",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "04M-100",
+          "pageNumber": 22,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "04M-101",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "04M-101",
+          "pageNumber": 23,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "04M-102",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "04M-102",
+          "pageNumber": 24,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "04T-001",
+          "pageNumber": 43,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "04T-701",
+          "pageNumber": 67,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "04A-001",
+          "pageNumber": 8,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "04M-801",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "5",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B05.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "05G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "05G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "05G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "05G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "05A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "05A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "05T-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "05T-401",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "05A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "6",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B06.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "06G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "06G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "06G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "06G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "06A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "06A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "06A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "06A-401",
+          "pageNumber": 7,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "06A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "06A-402",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "06A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "06IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "06IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "06IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "06IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "06P-101",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06P-102",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06M-001",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06M-100",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06M-100",
+          "pageNumber": 23,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "06M-101",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06M-101",
+          "pageNumber": 24,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "06M-102",
+          "pageNumber": 25,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06M-102",
+          "pageNumber": 25,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "06M-401",
+          "pageNumber": 26,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "06M-401",
+          "pageNumber": 26,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "06T-001",
+          "pageNumber": 44,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "06T-701",
+          "pageNumber": 58,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "06A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "06M-801",
+          "pageNumber": 29,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "61",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B61.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "61G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "61G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "61G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "61G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "61H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "61H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "61H-102",
+          "pageNumber": 7,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "61H-102",
+          "pageNumber": 7,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "61A-401",
+          "pageNumber": 10,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "61A-512",
+          "pageNumber": 12,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "61IN101",
+          "pageNumber": 14,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "61IN101",
+          "pageNumber": 14,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "61IN101",
+          "pageNumber": 14,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "61P-100",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "61M-001",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "61M-100",
+          "pageNumber": 25,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "61M-100",
+          "pageNumber": 25,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "61M-101",
+          "pageNumber": 26,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "61M-101",
+          "pageNumber": 26,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "61M-102",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "61M-102",
+          "pageNumber": 27,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "61M-401",
+          "pageNumber": 28,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "61M-401",
+          "pageNumber": 28,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "61T-001",
+          "pageNumber": 47,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "61T-701",
+          "pageNumber": 65,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "61A-001",
+          "pageNumber": 8,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "61M-801",
+          "pageNumber": 31,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "62",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B62.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "62G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "62G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "62G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "62G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "62H-101",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "62H-101",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "62A-400",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "62A-400",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "62A-400",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "62A-400",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "62A-512",
+          "pageNumber": 11,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "62IN101",
+          "pageNumber": 13,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "62IN101",
+          "pageNumber": 13,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "62IN101",
+          "pageNumber": 13,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "62IN101",
+          "pageNumber": 13,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "62P-100",
+          "pageNumber": 15,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "62P-101",
+          "pageNumber": 16,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "62P-102",
+          "pageNumber": 17,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "62P-401",
+          "pageNumber": 18,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "62M-001",
+          "pageNumber": 26,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "62M-100",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "62M-100",
+          "pageNumber": 27,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "62M-101",
+          "pageNumber": 28,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "62M-101",
+          "pageNumber": 28,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "62M-401",
+          "pageNumber": 30,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "62M-401",
+          "pageNumber": 30,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "62T-001",
+          "pageNumber": 49,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "62T-701",
+          "pageNumber": 63,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "62A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "62M-801",
+          "pageNumber": 33,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "7",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B07.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "07G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "07G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "07G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "07G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "07A-400",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "07A-400",
+          "pageNumber": 7,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "07A-400",
+          "pageNumber": 7,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "07A-400",
+          "pageNumber": 7,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "07A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "07IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "07IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "07IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "07IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "07P-100",
+          "pageNumber": 20,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "07M-001",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "07M-100",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "07M-100",
+          "pageNumber": 22,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "07M-102",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "07M-102",
+          "pageNumber": 23,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "07M-401",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "07M-401",
+          "pageNumber": 24,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "07T-001",
+          "pageNumber": 41,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "07T-701",
+          "pageNumber": 55,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "07A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "07M-801",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "70",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B70.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "70G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "70G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "70G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "70G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "70H-100",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "70H-100",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "70A-400",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "70A-400",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "70A-400",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "70A-400",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "70A-512",
+          "pageNumber": 11,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "70IN101",
+          "pageNumber": 13,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "70IN101",
+          "pageNumber": 13,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "70IN101",
+          "pageNumber": 13,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "70IN101",
+          "pageNumber": 13,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "70M-001",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "70M-100",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "70M-100",
+          "pageNumber": 22,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "70M-101",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "70M-101",
+          "pageNumber": 23,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "70M-102",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "70M-102",
+          "pageNumber": 24,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "70M-401",
+          "pageNumber": 25,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "70M-401",
+          "pageNumber": 25,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "70T-001",
+          "pageNumber": 43,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "70T-701",
+          "pageNumber": 56,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "70A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "70M-801",
+          "pageNumber": 28,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "78-78A",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B78_78A.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "78_78AG-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "78_78AG-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "78_78AG-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "78_78AH-100",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "78_78AH-100",
+          "pageNumber": 6,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "78_78AH-103",
+          "pageNumber": 7,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "78_78AH-103",
+          "pageNumber": 7,
+          "evidenceText": "02 82 11 DURING ABATEMENT WORK. COORDINATE TIMING WITH COR (48 HR MAX) TO MINIMIZE",
+          "sectionNumber": "02 82 11"
+        },
+        {
+          "sheetNumber": "78_78AA-402",
+          "pageNumber": 11,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "78_78AA-501",
+          "pageNumber": 12,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "78_78AA-512",
+          "pageNumber": 14,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "78_78AIN101",
+          "pageNumber": 16,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "78_78AIN101",
+          "pageNumber": 16,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "78_78AIN101",
+          "pageNumber": 16,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "78_78AM-001",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-100",
+          "pageNumber": 28,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-100",
+          "pageNumber": 28,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-100",
+          "pageNumber": 28,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-101",
+          "pageNumber": 29,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-101",
+          "pageNumber": 29,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-101",
+          "pageNumber": 29,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-102",
+          "pageNumber": 30,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-102",
+          "pageNumber": 30,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-102",
+          "pageNumber": 30,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-103",
+          "pageNumber": 31,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-103",
+          "pageNumber": 31,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-103",
+          "pageNumber": 31,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-104",
+          "pageNumber": 32,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-104",
+          "pageNumber": 32,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-104",
+          "pageNumber": 32,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-401",
+          "pageNumber": 33,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-401",
+          "pageNumber": 33,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-401",
+          "pageNumber": 33,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-402",
+          "pageNumber": 34,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "78_78AM-402",
+          "pageNumber": 34,
+          "evidenceText": "SPECIFICATION SECTION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AM-402",
+          "pageNumber": 34,
+          "evidenceText": "DRAWINGS FOR EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "78_78AM-501",
+          "pageNumber": 35,
+          "evidenceText": "SPECIFICATION 23 23 00",
+          "sectionNumber": "23 23 00"
+        },
+        {
+          "sheetNumber": "78_78AM-701",
+          "pageNumber": 36,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "78_78AT-001",
+          "pageNumber": 59,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "78_78AT-701",
+          "pageNumber": 91,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "78_78AA-001",
+          "pageNumber": 8,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "78_78AM-801",
+          "pageNumber": 38,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "8",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B08.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "08G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "08G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "08G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "08G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "08H-102",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "08A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "08A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "08A-401",
+          "pageNumber": 8,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "08A-401",
+          "pageNumber": 8,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "08A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "08IN101",
+          "pageNumber": 12,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "08IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "08IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "08IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "08M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "08M-100",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "08M-100",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "08M-102",
+          "pageNumber": 19,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "08M-102",
+          "pageNumber": 19,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "08M-701",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "08T-001",
+          "pageNumber": 36,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "08T-701",
+          "pageNumber": 50,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "08A-001",
+          "pageNumber": 7,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "08M-801",
+          "pageNumber": 22,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "80",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B80.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "80G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "80G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "80G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "80G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "80A-401",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "80A-512",
+          "pageNumber": 10,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "80IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "80IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "80IN101",
+          "pageNumber": 12,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "80M-001",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "80M-101",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "80M-101",
+          "pageNumber": 18,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "80T-001",
+          "pageNumber": 34,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "80T-701",
+          "pageNumber": 47,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "80A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "80M-801",
+          "pageNumber": 21,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "81",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B81.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "81G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "81G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "81G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "81G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "81A-400",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATION 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "81A-400",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "81A-512",
+          "pageNumber": 8,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "81M-001",
+          "pageNumber": 9,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "81M-101",
+          "pageNumber": 10,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "81M-101",
+          "pageNumber": 10,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "81T-001",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "81T-701",
+          "pageNumber": 33,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "81A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "81M-801",
+          "pageNumber": 13,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "82",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B82.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "82G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "82G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "82G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "82G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "82A-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "82A-401",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "82M-001",
+          "pageNumber": 8,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "82M-101",
+          "pageNumber": 9,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "82M-101",
+          "pageNumber": 9,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "82T-001",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "82T-701",
+          "pageNumber": 34,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "82A-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "82M-801",
+          "pageNumber": 12,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "9",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.B09.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "09G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "09G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "09G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "09G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "09H-100",
+          "pageNumber": 6,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "09H-101",
+          "pageNumber": 7,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "09H-102",
+          "pageNumber": 8,
+          "evidenceText": "SPEC SECTION 02 82 13.13",
+          "sectionNumber": "02 82 13.13"
+        },
+        {
+          "sheetNumber": "09A-400",
+          "pageNumber": 10,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "09A-400",
+          "pageNumber": 10,
+          "evidenceText": "09 29 00",
+          "sectionNumber": "09 29 00"
+        },
+        {
+          "sheetNumber": "09A-400",
+          "pageNumber": 10,
+          "evidenceText": "07 92 00",
+          "sectionNumber": "07 92 00"
+        },
+        {
+          "sheetNumber": "09A-400",
+          "pageNumber": 10,
+          "evidenceText": "09 22 16",
+          "sectionNumber": "09 22 16"
+        },
+        {
+          "sheetNumber": "09A-512",
+          "pageNumber": 13,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "09IN101",
+          "pageNumber": 15,
+          "evidenceText": "08 87 33",
+          "sectionNumber": "08 87 33"
+        },
+        {
+          "sheetNumber": "09IN101",
+          "pageNumber": 15,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "09IN101",
+          "pageNumber": 15,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "09IN101",
+          "pageNumber": 15,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "09M-001",
+          "pageNumber": 23,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "09M-100",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "09M-100",
+          "pageNumber": 24,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "09M-101",
+          "pageNumber": 25,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "09M-101",
+          "pageNumber": 25,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "09M-102",
+          "pageNumber": 26,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "09M-102",
+          "pageNumber": 26,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "09M-401",
+          "pageNumber": 27,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "09M-401",
+          "pageNumber": 27,
+          "evidenceText": "EACH DRAIN LINE INSTALLATION PER 01 33 23 PRIOR TO BEGINNING WORK.",
+          "sectionNumber": "01 33 23"
+        },
+        {
+          "sheetNumber": "09M-701",
+          "pageNumber": 29,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "09T-001",
+          "pageNumber": 46,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "09T-701",
+          "pageNumber": 60,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "09A-001",
+          "pageNumber": 9,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        },
+        {
+          "sheetNumber": "09M-801",
+          "pageNumber": 30,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "CRESCENT-HOUSE",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.BCH.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "BCHG-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "BCHG-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "BCHG-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "BCHGA-401",
+          "pageNumber": 7,
+          "evidenceText": "SPECIFICATIONS 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "BCHGA-401",
+          "pageNumber": 7,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "BCHGA-512",
+          "pageNumber": 9,
+          "evidenceText": "SECTION 07 84 00",
+          "sectionNumber": "07 84 00"
+        },
+        {
+          "sheetNumber": "BCHT-001",
+          "pageNumber": 15,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "BCHGA-001",
+          "pageNumber": 6,
+          "evidenceText": "SECTION 01 26 13",
+          "reference": "012613"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "MCR",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.MCR.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "MCRG-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "MCRG-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "MCRG-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "MCRGI101",
+          "pageNumber": 8,
+          "evidenceText": "SECTION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "MCRGI101",
+          "pageNumber": 8,
+          "evidenceText": "01 35 26 OF THE VA MASTER CONSTRUCTION SPECIFICATION.",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "MCRCG502",
+          "pageNumber": 15,
+          "evidenceText": "SPECIFICATION 31 20 00",
+          "sectionNumber": "31 20 00"
+        },
+        {
+          "sheetNumber": "MCRCU101",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION 33 10 00",
+          "sectionNumber": "33 10 00"
+        },
+        {
+          "sheetNumber": "MCRCU101",
+          "pageNumber": 17,
+          "evidenceText": "SPECIFICATION 33 30 00",
+          "sectionNumber": "33 30 00"
+        },
+        {
+          "sheetNumber": "MCRCU102",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION 33 10 00",
+          "sectionNumber": "33 10 00"
+        },
+        {
+          "sheetNumber": "MCRCU102",
+          "pageNumber": 18,
+          "evidenceText": "SPECIFICATION 33 30 00",
+          "sectionNumber": "33 30 00"
+        },
+        {
+          "sheetNumber": "MCRCU201",
+          "pageNumber": 19,
+          "evidenceText": "SPECIFICATION 33 10 00",
+          "sectionNumber": "33 10 00"
+        },
+        {
+          "sheetNumber": "MCRCU201",
+          "pageNumber": 19,
+          "evidenceText": "SPECIFICATION 33 30 00",
+          "sectionNumber": "33 30 00"
+        },
+        {
+          "sheetNumber": "MCRCU501",
+          "pageNumber": 20,
+          "evidenceText": "SPEC. SECTION 33 40 00",
+          "sectionNumber": "33 40 00"
+        },
+        {
+          "sheetNumber": "MCRCU501",
+          "pageNumber": 20,
+          "evidenceText": "SPEC. SECTION 32 05 23",
+          "sectionNumber": "32 05 23"
+        },
+        {
+          "sheetNumber": "MCRS-202",
+          "pageNumber": 24,
+          "evidenceText": "SPECIFICATION SECTION 05 40 00",
+          "sectionNumber": "05 40 00"
+        },
+        {
+          "sheetNumber": "MCRS-701",
+          "pageNumber": 29,
+          "evidenceText": "SPECIFICATIONS SECTION 05 40 00",
+          "sectionNumber": "05 40 00"
+        },
+        {
+          "sheetNumber": "MCRA-400",
+          "pageNumber": 39,
+          "evidenceText": "SPECIFICATION 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "MCRA-400",
+          "pageNumber": 39,
+          "evidenceText": "SPECIFICATION 08 71 00",
+          "sectionNumber": "08 71 00"
+        },
+        {
+          "sheetNumber": "MCRA-400",
+          "pageNumber": 39,
+          "evidenceText": "04 05 13",
+          "sectionNumber": "04 05 13"
+        },
+        {
+          "sheetNumber": "MCRIN101",
+          "pageNumber": 47,
+          "evidenceText": "09 51 00",
+          "sectionNumber": "09 51 00"
+        },
+        {
+          "sheetNumber": "MCRIN101",
+          "pageNumber": 47,
+          "evidenceText": "10 26 00",
+          "sectionNumber": "10 26 00"
+        },
+        {
+          "sheetNumber": "MCRIN101",
+          "pageNumber": 47,
+          "evidenceText": "09 65 19",
+          "sectionNumber": "09 65 19"
+        },
+        {
+          "sheetNumber": "MCRIN101",
+          "pageNumber": 47,
+          "evidenceText": "09 91 00",
+          "sectionNumber": "09 91 00"
+        },
+        {
+          "sheetNumber": "MCRIN101",
+          "pageNumber": 47,
+          "evidenceText": "09 30 13",
+          "sectionNumber": "09 30 13"
+        },
+        {
+          "sheetNumber": "MCRIN101",
+          "pageNumber": 47,
+          "evidenceText": "09 65 13",
+          "sectionNumber": "09 65 13"
+        },
+        {
+          "sheetNumber": "MCRQ-601",
+          "pageNumber": 49,
+          "evidenceText": "22 40 00",
+          "sectionNumber": "22 40 00"
+        },
+        {
+          "sheetNumber": "MCRP-100",
+          "pageNumber": 61,
+          "evidenceText": "SPECIFICATION 22 40 00",
+          "sectionNumber": "22 40 00"
+        },
+        {
+          "sheetNumber": "MCRP-100",
+          "pageNumber": 61,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "MCRP-101",
+          "pageNumber": 62,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "MCRP-401",
+          "pageNumber": 63,
+          "evidenceText": "COMPLETE LAYOUT DRAWINGS SHALL BE REQUIRED BY 22 05 11 COMMON",
+          "sectionNumber": "22 05 11"
+        },
+        {
+          "sheetNumber": "MCRM-001",
+          "pageNumber": 65,
+          "evidenceText": "SPECIFICATION SECTION 230593",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "MCRM-100",
+          "pageNumber": 66,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "MCRM-401",
+          "pageNumber": 67,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "MCRM-402",
+          "pageNumber": 68,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "MCRM-403",
+          "pageNumber": 69,
+          "evidenceText": "SPECIFICATION SECTION 23 05 93",
+          "sectionNumber": "23 05 93"
+        },
+        {
+          "sheetNumber": "MCRM-501",
+          "pageNumber": 70,
+          "evidenceText": "SPECIFICATION 23 23 00",
+          "sectionNumber": "23 23 00"
+        },
+        {
+          "sheetNumber": "MCRM-701",
+          "pageNumber": 71,
+          "evidenceText": "SPECIFICATION 23 81 23",
+          "sectionNumber": "23 81 23"
+        },
+        {
+          "sheetNumber": "MCRM-702",
+          "pageNumber": 72,
+          "evidenceText": "SPECIFICATION SECTION 230923",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "MCRM-802",
+          "pageNumber": 74,
+          "evidenceText": "SPECIFICATION 23 09 23",
+          "sectionNumber": "23 09 23"
+        },
+        {
+          "sheetNumber": "MCRT-001",
+          "pageNumber": 98,
+          "evidenceText": "SPECIFICATION SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "MCRT-701",
+          "pageNumber": 117,
+          "evidenceText": "SPECIFICATION SECTION 27 05 33",
+          "sectionNumber": "27 05 33"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "MCRM-702",
+          "pageNumber": 72,
+          "evidenceText": "SECTION 230900",
+          "reference": "230900"
+        },
+        {
+          "sheetNumber": "MCRM-801",
+          "pageNumber": 73,
+          "evidenceText": "SPECIFICATION SECTION 23 50 93",
+          "reference": "235093"
+        }
+      ],
+      "unverifiedSheets": []
+    },
+    {
+      "buildingId": "SITE",
+      "sourceFileName": "518-22-700.Bedford.EHRM.IFC.SITE.20260316.pdf",
+      "citations": [
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "specification 10 44 13",
+          "sectionNumber": "10 44 13"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "Specification 01 91 00",
+          "sectionNumber": "01 91 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "comprehensive schedule of work in compliance with 01 32 16.15 PROJECT SCHEDULES (SMALL",
+          "sectionNumber": "01 32 16.15"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "07 08 00 \u2013 FACILITY EXTERIOR CLOSURE COMMISSIONING.",
+          "sectionNumber": "07 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "21 08 00 \u2013 COMMISSIONING OF FIRE SUPPRESSION SYSTEMS.",
+          "sectionNumber": "21 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "22 08 00 \u2013 COMMISSIONING OF PLUMBING SYSTEMS.",
+          "sectionNumber": "22 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "23 08 00 \u2013 COMMISSIONING OF HVAC SYSTEMS.",
+          "sectionNumber": "23 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "26 08 00 \u2013 COMMISSIONING OF ELECTRICAL SYSTEMS.",
+          "sectionNumber": "26 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "27 08 00 \u2013 COMMISSIONING OF COMMUNICATIONS SYSTEMS.",
+          "sectionNumber": "27 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "28 08 00 \u2013 COMMISSIONING OF SECURITY SYSTEMS.",
+          "sectionNumber": "28 08 00"
+        },
+        {
+          "sheetNumber": "G-000",
+          "pageNumber": 1,
+          "evidenceText": "33 08 00 \u2013 COMMISSIONING OF SITE UTILITIES.",
+          "sectionNumber": "33 08 00"
+        },
+        {
+          "sheetNumber": "G-010",
+          "pageNumber": 3,
+          "evidenceText": "SECTION 01 35 26",
+          "sectionNumber": "01 35 26"
+        },
+        {
+          "sheetNumber": "G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 01 00 00",
+          "sectionNumber": "01 00 00"
+        },
+        {
+          "sheetNumber": "G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 33 10 00",
+          "sectionNumber": "33 10 00"
+        },
+        {
+          "sheetNumber": "G-012",
+          "pageNumber": 5,
+          "evidenceText": "SPECIFICATION 33 30 00",
+          "sectionNumber": "33 30 00"
+        },
+        {
+          "sheetNumber": "G-012",
+          "pageNumber": 5,
+          "evidenceText": "GENERAL REQUIREMENTS FOR CONTRACTORS ON ALL CONSTRUCTION PROJECTS (SEE 01 57 19 TEMPORARY ENVIRONMENTAL",
+          "sectionNumber": "01 57 19"
+        },
+        {
+          "sheetNumber": "T-501",
+          "pageNumber": 28,
+          "evidenceText": "SECTION 32 12 16",
+          "sectionNumber": "32 12 16"
+        },
+        {
+          "sheetNumber": "T-501",
+          "pageNumber": 28,
+          "evidenceText": "SECTION 32 05 23",
+          "sectionNumber": "32 05 23"
+        }
+      ],
+      "unindexed": [
+        {
+          "sheetNumber": "T-501",
+          "pageNumber": 28,
+          "evidenceText": "SECTION 31 20 11",
+          "reference": "312011"
+        }
+      ],
+      "unverifiedSheets": []
+    }
+  ]
+}

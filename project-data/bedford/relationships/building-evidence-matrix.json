@@ -1,0 +1,381 @@
+{
+  "sourceDates": {
+    "procore": "2026-12-22",
+    "p6": "historical unprogressed baseline",
+    "spec": "2026-04-13 IFC"
+  },
+  "warnings": [
+    "Counts do not establish construction progress, approval, readiness, or drawing-to-activity links.",
+    "Source-referenced spec sections are Procore field values; drawing-to-spec applicability remains unverified.",
+    "Buildings without source PDF have indexed sheets only."
+  ],
+  "rows": [
+    {
+      "building": "1",
+      "sheets": 50,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 148,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-1.json"
+    },
+    {
+      "building": "2",
+      "sheets": 66,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 262,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-2.json"
+    },
+    {
+      "building": "3",
+      "sheets": 50,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 138,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-3.json"
+    },
+    {
+      "building": "4",
+      "sheets": 74,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 241,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-4.json"
+    },
+    {
+      "building": "5",
+      "sheets": 31,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 52,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-5.json"
+    },
+    {
+      "building": "6",
+      "sheets": 63,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 195,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-6.json"
+    },
+    {
+      "building": "7",
+      "sheets": 60,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 200,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-7.json"
+    },
+    {
+      "building": "8",
+      "sheets": 56,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 167,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-8.json"
+    },
+    {
+      "building": "9",
+      "sheets": 65,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 246,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 1,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-9.json"
+    },
+    {
+      "building": "10",
+      "sheets": 51,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 146,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-10.json"
+    },
+    {
+      "building": "12",
+      "sheets": 20,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 14,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-12.json"
+    },
+    {
+      "building": "13",
+      "sheets": 46,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 148,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-13.json"
+    },
+    {
+      "building": "14",
+      "sheets": 46,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 148,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-14.json"
+    },
+    {
+      "building": "15",
+      "sheets": 47,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 148,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-15.json"
+    },
+    {
+      "building": "16",
+      "sheets": 45,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 137,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-16.json"
+    },
+    {
+      "building": "17-29",
+      "sheets": 47,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 148,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-17-29.json"
+    },
+    {
+      "building": "18",
+      "sheets": 48,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 148,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-18.json"
+    },
+    {
+      "building": "20",
+      "sheets": 24,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 64,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-20.json"
+    },
+    {
+      "building": "21-19",
+      "sheets": 37,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 88,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-21-19.json"
+    },
+    {
+      "building": "22",
+      "sheets": 25,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 72,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-22.json"
+    },
+    {
+      "building": "33",
+      "sheets": 26,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 86,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-33.json"
+    },
+    {
+      "building": "61",
+      "sheets": 70,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 246,
+      "sourceLocatedRecords": 7,
+      "titleMentionRecords": 5,
+      "sourceReferencedSpecSections": [
+        "013526",
+        "233600",
+        "260526",
+        "262511"
+      ],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-61.json"
+    },
+    {
+      "building": "62",
+      "sheets": 68,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 242,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-62.json"
+    },
+    {
+      "building": "70",
+      "sheets": 62,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 246,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 1,
+      "sourceReferencedSpecSections": [
+        "092216"
+      ],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-70.json"
+    },
+    {
+      "building": "78-78A",
+      "sheets": 102,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 417,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-78-78A.json"
+    },
+    {
+      "building": "80",
+      "sheets": 52,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 156,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 1,
+      "sourceReferencedSpecSections": [
+        "092216"
+      ],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-80.json"
+    },
+    {
+      "building": "81",
+      "sheets": 35,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 54,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-81.json"
+    },
+    {
+      "building": "82",
+      "sheets": 36,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 61,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-82.json"
+    },
+    {
+      "building": "CRESCENT-HOUSE",
+      "sheets": 26,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 32,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-CRESCENT-HOUSE.json"
+    },
+    {
+      "building": "MCR",
+      "sheets": 120,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 281,
+      "sourceLocatedRecords": 13,
+      "titleMentionRecords": 13,
+      "sourceReferencedSpecSections": [
+        "010000",
+        "013526",
+        "033000",
+        "092216",
+        "092900",
+        "095100",
+        "233100",
+        "233600",
+        "238100",
+        "260526",
+        "262511"
+      ],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-MCR.json"
+    },
+    {
+      "building": "SITE",
+      "sheets": 29,
+      "sourcePdfAvailable": true,
+      "p6BaselineActivities": 364,
+      "sourceLocatedRecords": 0,
+      "titleMentionRecords": 0,
+      "sourceReferencedSpecSections": [],
+      "sourceLinkedScheduleTasks": 0,
+      "sourceFile": "building-SITE.json"
+    }
+  ],
+  "unlocatedProcoreRecords": 103,
+  "specPageAudit": {
+    "verified": 173,
+    "needsReview": 1
+  }
+}

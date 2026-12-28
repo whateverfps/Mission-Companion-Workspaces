@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-deployment="pages" data-release="cb964cf10f0f">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08131b" />
+  <link rel="icon" href="./icon.ico" />
+  <link rel="stylesheet" href="./src/app.css?v=cb964cf10f0f" />
+  <link rel="stylesheet" href="./src/project-shell.css?v=cb964cf10f0f" />
+  <title>Mission Companion</title>
+</head>
+<body>
+  <div id="app"><div class="boot">Loading Mission Companion…</div></div>
+  <noscript><div class="fatal-boot">Mission Companion requires JavaScript.</div></noscript>
+  <script>
+    window.__MC_BOOT_TIME__=Date.now();
+    window.setTimeout(()=>{
+      const boot=document.querySelector('#app .boot');
+      if(boot){boot.textContent='Still loading Mission Companion ('+(window.__MC_STARTUP_STAGE__||'startup')+'). If this persists, reload and check diagnostics.';}
+    },12000);
+  </script>
+  <script type="module" src="./src/app.js?v=cb964cf10f0f"></script>
+</body>
+</html>
