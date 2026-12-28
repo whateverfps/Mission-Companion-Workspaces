@@ -1,4 +1,4 @@
-import {answerChief} from './chief-workspace.js?v=chief-decision-20261228';
+import {answerChief} from './chief-workspace.js?v=chief-summary-20261228';
 import {workspaceDirectoryPage,buildingBrief} from './workspace-portfolio.js?v=20261228-ui32';
 import {activitySourceConnections} from './activity-source-connections.js?v=20261224-ui21';
 import {buildingRecordLinks} from './workspace-record-links.js?v=20261228-ui29';

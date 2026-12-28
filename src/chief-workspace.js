@@ -174,6 +174,25 @@ export async function answerChief(prompt,model,context={},options={}){
    }
    return done();
  }
+ const registerSummary=/\b(?:summary|summarize|summarise|overview|snapshot|breakdown|rollup|roll-up)\b/.test(q)&&/\bsubmittals?\b/.test(q)&&!sec&&!number&&!subId;
+ if(registerSummary){
+  const rows=subs;
+  const counts=new Map();
+  for(const r of rows){const status=clean(r.status)||'Status unavailable';counts.set(status,(counts.get(status)||0)+1)}
+  lines.push(`**${name} · Submittal register summary**`);
+  lines.push(`**${rows.length} current submittal records** in the ${w?'building-scoped':'project-wide'} imported register.`);
+  if(rows.length){
+   lines.push('**Status breakdown:**');
+   for(const [status,count] of [...counts].sort((a,b)=>b[1]-a[1]))lines.push(`- ${status}: ${count}`);
+   const needing=rows.filter(r=>r.open||r.revise);
+   lines.push(`**Needing attention:** ${needing.length} open or revision-required records (based on imported statuses).`);
+   for(const r of needing.slice(0,5)){recordRef(r);lines.push('- '+line(r))}
+   if(needing.length>5)lines.push(`Showing 5 of ${needing.length} needing attention.`);
+  }else lines.push('No accepted submittal records are currently available in this scope. Check import and record loading before interpreting this as zero project submittals.');
+  lines.push('Imported register'+(model.chiefImportDate?' · '+model.chiefImportDate:'')+'. This summarizes register status, not approval of the underlying work.');
+  if(model.identityReview?.length)lines.push(`${model.identityReview.length} rows with unresolved IDs are excluded from the project register.`);
+  return done(null,{register:'submittal',status:'all'});
+ }
  const genericActions=/due today|due this week|past due|overdue|ball in court|outstanding|^whats open|action items|resubmit|revise and|d\/rr/.test(q);
  const ownerAsk=/who (?:has|owns|is holding|is responsible)|ball in court|by (?:owner|person)/.test(q);
  const followRows=last.register&&!questionSub&&!questionRfi&&/\b(them|those|these|ones|which are|who has|who owns|which of|how many are)\b/.test(q)&&!isSpec&&!isDrawing&&!scheduleAsk;
