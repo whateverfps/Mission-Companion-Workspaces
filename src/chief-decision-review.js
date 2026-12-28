@@ -11,25 +11,27 @@ import {rfiRows,submittalRows} from './project-records-view.js';
 // Evidence is limited to direct schedule/record facts; keyword-adjacent specs
 // and drawings cannot be used to claim an authorization.
 export function reviewStartDecision({question,workspace,schedule,records=[],today,lookahead,specifications=[]}){
- if(!workspace||!(/\b(?:can|may|should|could)\b.{0,90}\b(?:start|begin|proceed|commence|mobiliz)/i.test(question)||/\b(?:is|are)\b.{0,90}\b(?:ready|clear|approved|authorized|allowed|safe)\b.{0,50}\b(?:start|begin|proceed|commence|work|abatement)/i.test(question)))return null;
+ if(!workspace||!(/\b(?:can|may|should|could)\b.{0,90}\b(?:start|begin|proceed|commence|mobiliz)/i.test(question)||/\b(?:is|are)\b.{0,90}\b(?:ready|clear|approved|authorized|allowed|safe)\b.{0,50}\b(?:start|begin|proceed|commence|work|abatement)/i.test(question)||/\b(?:what(?:'s| is)?|which|anything)\b.{0,60}\b(?:preventing|blocking|holding up|stopping|delaying)\b.{0,90}\b(?:start|begin|proceed|commence|abatement|work)/i.test(question)||/\b(?:blockers?|constraints?|prerequisites?)\b.{0,60}\b(?:start|begin|abatement|work)/i.test(question)))return null;
  const scope=String(workspace.buildingId||workspace.id.replace(/^building-/,'')).toUpperCase();
  const tasks=scheduleWorkspaceActivities(workspace,schedule?.activities||[]);
  const end=shiftDate(today,/next week/i.test(question)?13:6);
  const from=/next week/i.test(question)?shiftDate(today,7):today;
  const activity=tasks.filter(t=>day(t.start)&&day(t.start)>=from&&day(t.start)<=end).sort((a,b)=>day(a.start).localeCompare(day(b.start)));
- const matching=activity.filter(t=>/abatement/i.test(question)?/abatement/i.test(t.name):true);
- const selected=matching.length?matching:activity;
+ const topic=/\b(?:abatement|asbestos|lead)\b/i.test(question)?/abatement|asbestos|lead/i:/\bbarrier\b/i.test(question)?/barrier/i:null;
+ const matching=activity.filter(t=>topic?topic.test(t.name):true);
+ const selected=topic?matching:activity;
  const contractor=(lookahead?.activities||[]).filter(t=>String(t.building||'').toUpperCase()===scope&&day(t.start)&&day(t.finish)&&day(t.start)<=end&&day(t.finish)>=from).sort((a,b)=>day(a.start).localeCompare(day(b.start)));
+ const topicContractor=topic?contractor.filter(t=>topic.test(t.name)):contractor;
  const openRfi=rfiRows(records,workspace,'all','',today).filter(r=>r.open);
  const openSub=submittalRows(records,workspace).filter(r=>r.open||r.revise);
- const graph=buildDecisionGraph({schedule,contractor,activities:selected,question,from,end});
- const candidateChecks=identifyWorkPrerequisites({activities:(lookahead?.activities||[]).filter(t=>String(t.building||'').toUpperCase()===scope),question,from,end});
+ const graph=buildDecisionGraph({schedule,contractor:topicContractor,activities:selected,question,from,end});
+ const candidateChecks=identifyWorkPrerequisites({activities:(lookahead?.activities||[]).filter(t=>String(t.building||'').toUpperCase()===scope),question,from,end}).filter(c=>!topic||topic.test(c.target.name));
  const lines=[`**${workspace.name||'Building '+scope} · Start decision review**`,
  '**Conclusion: The imported records do not establish authorization to start.** A planned activity date, a related specification, or a submitted document is not proof of approval or site readiness.',
  `**Scheduled evidence:** P6 data date ${label(schedule?.summary?.projectDataDate)}; ${selected.length} P6 activity starts in ${label(from)} – ${label(end)}. Contractor lookahead dated ${label(lookahead?.documentDate)} contains ${contractor.length} overlapping building rows. These sources are not equivalent and may conflict. Field completion is unverified.`];
  lines.push(`**Decision graph:** ${graph.nodes.length} source-linked activity nodes, ${graph.edges.length} P6 predecessor relationships; ${graph.gate.confirmedBlockers} confirmed blockers, ${graph.gate.unverifiedDependencies} predecessor completions unverified. This is not an approval determination.`);
  if(graph.findings.some(f=>f.kind==='unmapped-sources'))lines.push('**Source conflict:** No verified crosswalk connects the contractor work to these P6 activities. Do not interpret the P6 closeout dates as evidence that the contractor abatement or barrier work is complete.');
- if(contractor.length){lines.push('**Contractor planned work (separate from P6):**');for(const t of contractor.slice(0,6))lines.push(`- ${t.name} · ${label(t.start)} to ${label(t.finish)} · lookahead row ${t.row||'unknown'}`)}
+ if(topicContractor.length){lines.push('**Contractor planned work for the requested topic (separate from P6):**');for(const t of topicContractor.slice(0,6))lines.push(`- ${t.name} · ${label(t.start)} to ${label(t.finish)} · lookahead row ${t.row||'unknown'}`)}
  if(candidateChecks.length){
   lines.push('**Work-specific planning checks (not yet verified contract requirements):**');
   for(const check of candidateChecks.slice(0,6)){
@@ -58,7 +60,7 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
      for(const {activity:a,type} of pred.slice(0,2))if(a){lines.push(`  - Predecessor ${a.id} · ${a.name} · ${type||'link type not reported'}`);refs.push({kind:'task',id:a.id,title:a.id})}
    }
  }
- const approvals=assessApprovalEvidence({records,building:scope,work:question+' '+contractor.map(t=>t.name).join(' ')});
+ const approvals=assessApprovalEvidence({records,building:scope,work:question+' '+topicContractor.map(t=>t.name).join(' ')});
  if(approvals.length){
   lines.push('**Candidate submittal approval evidence (imported register, not authorization):**');
   for(const item of approvals.slice(0,5)){
@@ -68,15 +70,17 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
   if(approvals.length>5)lines.push(`${approvals.length-5} additional candidate records not shown.`);
  }else lines.push('**Approval evidence:** No candidate submittal found in the imported register using the building, work description, or related topic. This does not establish that an approval is absent.');
  const taskLinks=findScheduleSubmittalLinks({records,schedule,workspace});
- if(taskLinks.linked.length){
-  lines.push('**Explicit submittal-to-P6 links (not confirmed schedule blockers):**');
-  for(const link of taskLinks.linked.slice(0,6)){
+ const relevantLinks=topic?taskLinks.linked.filter(link=>topic.test(link.activityName)):taskLinks.linked;
+ if(relevantLinks.length){
+  lines.push('**Explicit submittal-to-P6 links for the requested work (not confirmed schedule blockers):**');
+  for(const link of relevantLinks.slice(0,6)){
    lines.push(`- Submittal ${link.number} rev ${link.revision||'unreported'} · ${link.status||'status unknown'} → P6 ${link.activityId} · ${link.activityName}. Link basis: ${link.linkBasis}; verify approval and whether this submittal is required for that activity.`);
    refs.push({kind:'record',id:link.recordId,title:link.number});refs.push({kind:'task',id:link.activityId,title:link.activityId});
   }
- }else lines.push('**Schedule-submittal crosswalk:** No explicit submittal Schedule Task value matched a P6 activity in this building. Open submittals cannot be called schedule blockers from this data alone.');
+ }else lines.push('**Schedule-submittal crosswalk:** No explicit submittal Schedule Task value matched a P6 activity for the requested work in this building. Open submittals cannot be called schedule blockers from this data alone.');
  if(taskLinks.unverified.length)lines.push(`${taskLinks.unverified.length} submittal schedule references could not be uniquely matched to P6 in this building; review the source IDs before asserting a link.`);
  lines.push(`**Register context:** ${openRfi.length} open RFIs and ${openSub.length} open/revision-required submittals scoped to this workspace. These are not automatically blockers; each needs a verified connection to the work before treating it as one.`);
+ if(topic&&!selected.length&&!topicContractor.length)lines.push('**Requested work not found in this date window:** No matching P6 or contractor lookahead activity was found. This does not prove the work is complete, cancelled, or authorized.');
  lines.push('**What is not established:** Signed work-specific approvals, actual predecessor completion, required safety/infection-control measures, site access, and contractor field readiness. Do not infer these from nearby drawing or specification citations.');
  lines.push('**Practical next step:** Ask the contractor to identify the exact activity and planned start, provide the approved work package and preparatory/field verification records, and confirm each applicable prerequisite with the COR and site authorities. Then make a start/no-start determination against those records.');
  if(lookahead?.documentDate)lines.push('Contractor lookahead source date '+label(lookahead.documentDate)+'; verify whether it has been superseded.');
