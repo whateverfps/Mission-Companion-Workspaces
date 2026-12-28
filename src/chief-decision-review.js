@@ -1,4 +1,4 @@
-import {assessApprovalEvidence} from './chief-approval-evidence.js';
+import {assessApprovalEvidence} from './chief-approval-evidence.js?v=approval-revisions-20261228';
 import {findAbatementClauses} from './chief-contract-clause-check.js';
 import {identifyWorkPrerequisites} from './chief-work-prerequisites.js';
 import {buildDecisionGraph} from './chief-decision-graph.js';
@@ -61,7 +61,7 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
  if(approvals.length){
   lines.push('**Candidate submittal approval evidence (imported register, not authorization):**');
   for(const item of approvals.slice(0,5)){
-   lines.push(`- ${item.number||item.recordId} · ${item.title} · status ${item.status} · ${item.scope} · work link ${item.workLink}. ${item.conclusion}`);
+   lines.push(`- ${item.number||item.recordId} · ${item.title} · Rev ${item.revision||"unreported"} · status ${item.status} · ${item.scope} · work link ${item.workLink}. ${item.conclusion}`);
    refs.push({kind:'record',id:item.recordId,title:item.number||item.recordId});
   }
   if(approvals.length>5)lines.push(`${approvals.length-5} additional candidate records not shown.`);
