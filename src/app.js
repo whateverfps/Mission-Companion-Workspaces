@@ -19196,6 +19196,8 @@ document.addEventListener('workspaces-mission-companion:next-open-chief', async 
 function reportStartupStage(message) {
   const boot = document.querySelector('#app .boot');
   if (boot) { boot.textContent = 'Loading Mission Companion… ' + message; boot.dataset.stage = message; }
+  const launch = document.querySelector('#workspaceLaunch [role=status]');
+  if (launch) launch.textContent = message.charAt(0).toUpperCase()+message.slice(1)+'…';
   window.__MC_STARTUP_STAGE__ = message;
 }
 reportStartupStage('opening project database');
@@ -19223,9 +19225,12 @@ engine.initialize()
     const bedfordNtpDoc = bedfordDocs.find(d => d.id === BEDFORD_NTP_SOURCE_DOCUMENT.id);
     const specDoc = bedfordDocs.find(d => d.id === BEDFORD_SPEC_DOCUMENT_ID);
     
-    // Register source files for built-in drawing documents if they don't exist
+    // The public workspace viewer opens a hosted sheet or section on demand.
+    // Retain complete local sources for the desktop and legacy document tools.
+    const loadFullSources = document.documentElement.dataset.deployment !== 'pages'
+      || new URLSearchParams(window.location.search).get('experience') === 'legacy';
     for (const drawingDoc of bedfordDrawingDocs) {
-      if (!drawingDoc?.builtIn || !drawingDoc.staticPath) continue;
+      if (!loadFullSources || !drawingDoc?.builtIn || !drawingDoc.staticPath) continue;
       const existingSource = await engine.sourceFile(drawingDoc.id);
       if (existingSource) continue;
       try {
@@ -19246,7 +19251,7 @@ engine.initialize()
       }
     }
     
-    if (specDoc && specDoc.builtIn && specDoc.staticPath) {
+    if (loadFullSources && specDoc && specDoc.builtIn && specDoc.staticPath) {
       const existingSource = await engine.sourceFile(specDoc.id);
       if (!existingSource) {
         try {
@@ -19290,28 +19295,6 @@ engine.initialize()
       }
     }
 
-    if (bedfordNtpDoc && bedfordNtpDoc.builtIn && bedfordNtpDoc.staticPath) {
-      const existingSource = await engine.sourceFile(bedfordNtpDoc.id);
-      if (!existingSource) {
-        try {
-          const response = await fetch(bedfordNtpDoc.staticPath);
-          if (response.ok) {
-            const blob = await response.blob();
-            await engine.putMany('sourceFiles', [{
-              documentId: bedfordNtpDoc.id,
-              projectId: bedfordNtpDoc.projectId,
-              sourceBlob: blob,
-              sourcePath: bedfordNtpDoc.staticPath,
-              contentHash: ''
-            }]);
-            console.log('Bedford NTP source file registered');
-          }
-        } catch (error) {
-          console.error('Failed to register Bedford NTP source:', error);
-        }
-      }
-    }
-    
     reportStartupStage('preparing project workspace');
     loadSettings();
     if (normalizeStartupExperience(state().settings.startupExperience) === 'mission-control') {
@@ -19322,12 +19305,13 @@ engine.initialize()
   .then(() => {
     reportStartupStage('opening workspaces');
     if (new URLSearchParams(window.location.search).get('experience') !== 'legacy') {
-      return import('./project-shell.js?v=cb964cf10f0f').then(({ mountProjectShell }) => mountProjectShell({ onSpecificationText: sections => chiefSpecificationSME.setTextSections(sections) }));
+      return import('./project-shell.js?v=eaf4b3780079').then(({ mountProjectShell }) => mountProjectShell({ onSpecificationText: sections => chiefSpecificationSME.setTextSections(sections) }));
     }
     nextOwnsPage = false;
     return switchExperience('mission-control', { force: true, focus: false });
   })
   .then(() => {
+    document.getElementById('workspaceLaunch')?.remove();
     verifyStartup();
 
     setLifecycle('ready', {
@@ -19355,6 +19339,7 @@ engine.initialize()
         }
       } catch { /* storage disabled, use the regular startup error UI */ }
     }
+    document.getElementById('workspaceLaunch')?.remove();
     setLifecycle('error');
 
     captureError(error, {

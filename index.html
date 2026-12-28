@@ -1,24 +1,31 @@
 <!doctype html>
-<html lang="en" data-deployment="pages" data-release="cb964cf10f0f">
+<html lang="en" data-deployment="pages" data-release="eaf4b3780079">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#08131b" />
   <link rel="icon" href="./icon.ico" />
-  <link rel="stylesheet" href="./src/app.css?v=cb964cf10f0f" />
-  <link rel="stylesheet" href="./src/project-shell.css?v=cb964cf10f0f" />
+  <link rel="stylesheet" href="./src/app.css?v=eaf4b3780079" />
+  <link rel="stylesheet" href="./src/project-shell.css?v=eaf4b3780079" />
   <title>Mission Companion</title>
 </head>
 <body>
+  <style>
+    #workspaceLaunch{position:fixed;z-index:99999;inset:0;display:grid;place-content:center;background:#f5f6f3;color:#172d25;text-align:center;font:600 24px system-ui,sans-serif;letter-spacing:-.7px}
+    #workspaceLaunch small{font:500 14px system-ui,sans-serif;letter-spacing:0;color:#456657;margin-top:10px}
+    #workspaceLaunch progress{width:240px;height:5px;accent-color:#277b5d;justify-self:center;margin-top:24px}
+  </style>
   <div id="app"><div class="boot">Loading Mission Companion…</div></div>
   <noscript><div class="fatal-boot">Mission Companion requires JavaScript.</div></noscript>
   <script>
     window.__MC_BOOT_TIME__=Date.now();
+    document.body.insertAdjacentHTML('beforeend','<div id="workspaceLaunch">Mission Companion<small role="status">Loading building workspaces…</small><progress aria-label="Loading"></progress></div>');
+    setTimeout(()=>{const status=document.querySelector('#workspaceLaunch small'); if(status)status.innerHTML='Still loading. <a href="">Reload workspace</a>';},25000);
     window.setTimeout(()=>{
       const boot=document.querySelector('#app .boot');
       if(boot){boot.textContent='Still loading Mission Companion ('+(window.__MC_STARTUP_STAGE__||'startup')+'). If this persists, reload and check diagnostics.';}
     },12000);
   </script>
-  <script type="module" src="./src/app.js?v=cb964cf10f0f"></script>
+  <script type="module" src="./src/app.js?v=eaf4b3780079"></script>
 </body>
 </html>
