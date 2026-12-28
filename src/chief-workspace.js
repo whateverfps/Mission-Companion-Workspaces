@@ -1,6 +1,6 @@
 import {startDecisionFollowup} from './chief-decision-followup.js';
 import {registerIntent} from './chief-question-intent.js';
-import {reviewStartDecision} from './chief-decision-review.js?v=decision-followup-20261228';
+import {reviewStartDecision} from './chief-decision-review.js?v=start-sequence-20261228';
 import {BEDFORD_PROJECT_MILESTONES} from './workspace-milestones.js';
 import {rfiRows, submittalRows, specKey, referencedSheets} from './project-records-view.js';
 import {effectiveRecord} from './structured-records.js';

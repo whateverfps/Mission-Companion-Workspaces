@@ -1,3 +1,4 @@
+import {proposedStartSequence} from './chief-start-sequence.js';
 import {buildStartDecisionBrief} from './chief-decision-brief.js';
 import {findScheduleSubmittalLinks} from './chief-schedule-submittal-links.js';
 import {assessApprovalEvidence} from './chief-approval-evidence.js?v=approval-revisions-20261228';
@@ -22,10 +23,12 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
  const matching=activity.filter(t=>topic?topic.test(t.name):true);
  const selected=topic?matching:activity;
  const contractor=(lookahead?.activities||[]).filter(t=>String(t.building||'').toUpperCase()===scope&&day(t.start)&&day(t.finish)&&day(t.start)<=end&&day(t.finish)>=from).sort((a,b)=>day(a.start).localeCompare(day(b.start)));
+ const proposed=proposedStartSequence({activities:lookahead?.activities||[],building:scope,from,end,question});
  const topicContractor=topic?contractor.filter(t=>topic.test(t.name)):contractor;
+ const decisionContractor=topicContractor.length?topicContractor:proposed.ordered;
  const openRfi=rfiRows(records,workspace,'all','',today).filter(r=>r.open);
  const openSub=submittalRows(records,workspace).filter(r=>r.open||r.revise);
- const graph=buildDecisionGraph({schedule,contractor:topicContractor,activities:selected,question,from,end});
+ const graph=buildDecisionGraph({schedule,contractor:decisionContractor,activities:selected,question,from,end});
  const candidateChecks=identifyWorkPrerequisites({activities:(lookahead?.activities||[]).filter(t=>String(t.building||'').toUpperCase()===scope),question,from,end}).filter(c=>!topic||topic.test(c.target.name));
  const lines=[`**${workspace.name||'Building '+scope} · Start decision review**`,
  '**Conclusion: The imported records do not establish authorization to start.** A planned activity date, a related specification, or a submitted document is not proof of approval or site readiness.',
@@ -85,8 +88,9 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
  lines.push('**What is not established:** Signed work-specific approvals, actual predecessor completion, required safety/infection-control measures, site access, and contractor field readiness. Do not infer these from nearby drawing or specification citations.');
  lines.push('**Practical next step:** Ask the contractor to identify the exact activity and planned start, provide the approved work package and preparatory/field verification records, and confirm each applicable prerequisite with the COR and site authorities. Then make a start/no-start determination against those records.');
  if(lookahead?.documentDate)lines.push('Contractor lookahead source date '+label(lookahead.documentDate)+'; verify whether it has been superseded.');
- const brief=buildStartDecisionBrief({workspace,from:label(from),end:label(end),selected,contractor:topicContractor,approvals,links:relevantLinks,clauses,checks:candidateChecks,openRfi,openSub,scheduleDate:label(schedule?.summary?.projectDataDate),lookaheadDate:label(lookahead?.documentDate),unmatched:taskLinks.unverified.length});
- const evidenceSummary={p6Starts:selected.length,contractorActivities:topicContractor.length,openRfis:openRfi.length,openSubmittals:openSub.length,linkedSubmittals:relevantLinks.map(l=>({number:l.number,revision:l.revision,status:l.status,activityId:l.activityId})).slice(0,8),candidateSubmittals:approvals.map(a=>({number:a.number,revision:a.revision,status:a.status,workLink:a.workLink})).slice(0,8),unmatchedScheduleReferences:taskLinks.unverified.length};
+ let brief=buildStartDecisionBrief({workspace,from:label(from),end:label(end),selected,contractor:decisionContractor,approvals,links:relevantLinks,clauses,checks:candidateChecks,openRfi,openSub,scheduleDate:label(schedule?.summary?.projectDataDate),lookaheadDate:label(lookahead?.documentDate),unmatched:taskLinks.unverified.length});
+ const evidenceSummary={p6Starts:selected.length,contractorActivities:decisionContractor.length,openRfis:openRfi.length,openSubmittals:openSub.length,linkedSubmittals:relevantLinks.map(l=>({number:l.number,revision:l.revision,status:l.status,activityId:l.activityId})).slice(0,8),candidateSubmittals:approvals.map(a=>({number:a.number,revision:a.revision,status:a.status,workLink:a.workLink})).slice(0,8),unmatchedScheduleReferences:taskLinks.unverified.length};
+ if(!topic&&proposed.found)brief=brief.replace('**Verified from imported records:**','**Contractor proposed start sequence (not authorization):**\n'+proposed.ordered.slice(0,7).map(a=>`- ${a.name}: ${label(a.start)}–${label(a.finish)} (lookahead row ${a.row||'unknown'})`).join('\n')+'\n**Verified from imported records:**');
  const wantsDetail=/\b(?:full|detailed|details|show (?:all|the) evidence|explain in depth)\b/i.test(question);
  return {content:wantsDetail?lines.join('\n'):brief,chiefSources:refs.slice(0,15),chiefFocus:{workspace:workspace.id,decisionQuestion:question,decisionTopic:topic?/abatement|asbestos|lead/.test(topic.source)?'abatement':/barrier/.test(topic.source)?'barrier work':'the requested work':'planned construction work',decisionScope:workspace.name||'Building '+scope,decisionEvidence:evidenceSummary},chiefScope:workspace.name||'Building '+scope};
 }
