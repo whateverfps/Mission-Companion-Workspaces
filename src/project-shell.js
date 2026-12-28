@@ -1,4 +1,4 @@
-import {workspaceDirectoryPage,buildingBrief} from './workspace-portfolio.js?v=20261228-ui30';
+import {workspaceDirectoryPage,buildingBrief} from './workspace-portfolio.js?v=20261228-ui32';
 import {activitySourceConnections} from './activity-source-connections.js?v=20261224-ui21';
 import {buildingRecordLinks} from './workspace-record-links.js?v=20261228-ui29';
 import {submittalRows, currentSubmittals, rfiRows as questionRows, registerView, recordButton, referencedSheets, specKey, statusName} from './project-records-view.js?v=20261228-ui29';
@@ -14,7 +14,7 @@ import { buildSpecificationsModel, reverseDrawingLookup, withDrawingCitations } 
 import { openImportReview } from './import-review-panel.js';
 import { loadStructuredRecords } from './structured-records.js';
 import { loadAuthoritativeProjectRecords } from './project-record-store.js';
-import { restoreUserProcoreRecords } from './user-procore-bootstrap.js';
+import { restoreUserProcoreRecords } from './user-procore-bootstrap.js?v=20261228-ui32';
 import { analyzeRfiRegister, filterRfiEntries, exportRfiRegisterCsv } from './rfi-register-intelligence.js';
 import { workspaceRfiLinks } from './workspace-rfi-links.js?v=20261228-ui29';
 import { searchP6Activities, scheduleWorkspaceActivities, p6ActivityRelationships } from './p6-schedule-model.js?v=20261228-ui29';
@@ -682,7 +682,9 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
   let structuredRecords = await loadAuthoritativeProjectRecords({ engine, projectId });
   try {
     const restored = await restoreUserProcoreRecords({ engine, projectId, baseURI: document.baseURI });
-    if (restored.added) structuredRecords = await loadAuthoritativeProjectRecords({ engine, projectId });
+    model.identityReview = restored.identityReview || [];
+    if (restored.published) structuredRecords = restored.records;
+    else if (restored.added) structuredRecords = await loadAuthoritativeProjectRecords({ engine, projectId });
   } catch (error) {
     console.warn('User-provided Procore export recovery unavailable', error);
   }

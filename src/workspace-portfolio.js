@@ -112,6 +112,10 @@ function projectHeader(model,today,rows) {
     <button data-overview-brief="outstanding">${controls.overdue.length} past P6 finishes to confirm ${icon('arrow')}</button>
     ${list('assigned-records','Ball in court',assigned)}
     ${projectReview(records,rows,today)}
+    ${model.identityReview?.length ? `<details class="portfolio-other" id="id-review"><summary>Check record IDs · ${model.identityReview.length}</summary>
+      <p>Confirm the number and revision in Procore. These rows are excluded from totals.</p>
+      ${model.identityReview.map(r=>`<p><strong>${esc(r.title)}</strong> · ${esc(r.file)} row ${esc(r.row)} · ${esc(r.issue)} ${esc(r.number||'')}${r.revision?` · Rev ${esc(r.revision)}`:''} · ${esc(r.status)}</p>`).join('')}
+      </details>` : ''}
     ${list('past-records','Past due records',past)}
   </div>`;
 }

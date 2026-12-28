@@ -19305,7 +19305,7 @@ engine.initialize()
   .then(() => {
     reportStartupStage('opening workspaces');
     if (new URLSearchParams(window.location.search).get('experience') !== 'legacy') {
-      return import('./project-shell.js?v=eaf4b3780079').then(({ mountProjectShell }) => mountProjectShell({ onSpecificationText: sections => chiefSpecificationSME.setTextSections(sections) }));
+      return import('./project-shell.js?v=eb80855e25d7').then(({ mountProjectShell }) => mountProjectShell({ onSpecificationText: sections => chiefSpecificationSME.setTextSections(sections) }));
     }
     nextOwnsPage = false;
     return switchExperience('mission-control', { force: true, focus: false });

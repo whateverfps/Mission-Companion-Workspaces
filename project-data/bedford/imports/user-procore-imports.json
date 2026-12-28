@@ -17170,5 +17170,25 @@
       ],
       "reviewState": "ready"
     }
+  ],
+  "identityReview": [
+    {
+      "file": "Submittals.csv",
+      "row": 106,
+      "title": "VAV Submittals",
+      "number": "1",
+      "revision": "0",
+      "status": "D/RR",
+      "issue": "Duplicate ID"
+    },
+    {
+      "file": "Submittals.csv",
+      "row": 107,
+      "title": "Grounding",
+      "number": "1",
+      "revision": "0",
+      "status": "D/RR",
+      "issue": "Duplicate ID"
+    }
   ]
 }
