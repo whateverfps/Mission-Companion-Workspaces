@@ -1,3 +1,4 @@
+import {buildStartDecisionBrief} from './chief-decision-brief.js';
 import {findScheduleSubmittalLinks} from './chief-schedule-submittal-links.js';
 import {assessApprovalEvidence} from './chief-approval-evidence.js?v=approval-revisions-20261228';
 import {findAbatementClauses} from './chief-contract-clause-check.js';
@@ -84,5 +85,7 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
  lines.push('**What is not established:** Signed work-specific approvals, actual predecessor completion, required safety/infection-control measures, site access, and contractor field readiness. Do not infer these from nearby drawing or specification citations.');
  lines.push('**Practical next step:** Ask the contractor to identify the exact activity and planned start, provide the approved work package and preparatory/field verification records, and confirm each applicable prerequisite with the COR and site authorities. Then make a start/no-start determination against those records.');
  if(lookahead?.documentDate)lines.push('Contractor lookahead source date '+label(lookahead.documentDate)+'; verify whether it has been superseded.');
- return {content:lines.join('\n'),chiefSources:refs.slice(0,15),chiefFocus:{workspace:workspace.id},chiefScope:workspace.name||'Building '+scope};
+ const brief=buildStartDecisionBrief({workspace,from:label(from),end:label(end),selected,contractor:topicContractor,approvals,links:relevantLinks,clauses,checks:candidateChecks,openRfi,openSub,scheduleDate:label(schedule?.summary?.projectDataDate),lookaheadDate:label(lookahead?.documentDate),unmatched:taskLinks.unverified.length});
+ const wantsDetail=/\b(?:full|detailed|details|show (?:all|the) evidence|explain in depth)\b/i.test(question);
+ return {content:wantsDetail?lines.join('\n'):brief,chiefSources:refs.slice(0,15),chiefFocus:{workspace:workspace.id},chiefScope:workspace.name||'Building '+scope};
 }
