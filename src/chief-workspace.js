@@ -1,5 +1,5 @@
 import {registerIntent} from './chief-question-intent.js';
-import {reviewStartDecision} from './chief-decision-review.js?v=approval-revisions-20261228';
+import {reviewStartDecision} from './chief-decision-review.js?v=schedule-crosswalk-20261228';
 import {BEDFORD_PROJECT_MILESTONES} from './workspace-milestones.js';
 import {rfiRows, submittalRows, specKey, referencedSheets} from './project-records-view.js';
 import {effectiveRecord} from './structured-records.js';

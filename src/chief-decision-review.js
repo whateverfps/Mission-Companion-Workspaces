@@ -1,3 +1,4 @@
+import {findScheduleSubmittalLinks} from './chief-schedule-submittal-links.js';
 import {assessApprovalEvidence} from './chief-approval-evidence.js?v=approval-revisions-20261228';
 import {findAbatementClauses} from './chief-contract-clause-check.js';
 import {identifyWorkPrerequisites} from './chief-work-prerequisites.js';
@@ -66,6 +67,15 @@ export function reviewStartDecision({question,workspace,schedule,records=[],toda
   }
   if(approvals.length>5)lines.push(`${approvals.length-5} additional candidate records not shown.`);
  }else lines.push('**Approval evidence:** No candidate submittal found in the imported register using the building, work description, or related topic. This does not establish that an approval is absent.');
+ const taskLinks=findScheduleSubmittalLinks({records,schedule,workspace});
+ if(taskLinks.linked.length){
+  lines.push('**Explicit submittal-to-P6 links (not confirmed schedule blockers):**');
+  for(const link of taskLinks.linked.slice(0,6)){
+   lines.push(`- Submittal ${link.number} rev ${link.revision||'unreported'} · ${link.status||'status unknown'} → P6 ${link.activityId} · ${link.activityName}. Link basis: ${link.linkBasis}; verify approval and whether this submittal is required for that activity.`);
+   refs.push({kind:'record',id:link.recordId,title:link.number});refs.push({kind:'task',id:link.activityId,title:link.activityId});
+  }
+ }else lines.push('**Schedule-submittal crosswalk:** No explicit submittal Schedule Task value matched a P6 activity in this building. Open submittals cannot be called schedule blockers from this data alone.');
+ if(taskLinks.unverified.length)lines.push(`${taskLinks.unverified.length} submittal schedule references could not be uniquely matched to P6 in this building; review the source IDs before asserting a link.`);
  lines.push(`**Register context:** ${openRfi.length} open RFIs and ${openSub.length} open/revision-required submittals scoped to this workspace. These are not automatically blockers; each needs a verified connection to the work before treating it as one.`);
  lines.push('**What is not established:** Signed work-specific approvals, actual predecessor completion, required safety/infection-control measures, site access, and contractor field readiness. Do not infer these from nearby drawing or specification citations.');
  lines.push('**Practical next step:** Ask the contractor to identify the exact activity and planned start, provide the approved work package and preparatory/field verification records, and confirm each applicable prerequisite with the COR and site authorities. Then make a start/no-start determination against those records.');
