@@ -3,10 +3,12 @@ root.innerHTML='<section class="card"><h2>Project-wide evidence search</h2><p>Se
 const rows=[];const safe=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 try{
 const urls=['./project-data/bedford/imports/user-procore-imports.json','./project-data/bedford/schedules/bedford-p6-baseline.json','./project-data/bedford/schedules/contractor-lookahead-2026-12-16.json'];
-const [p,s,l]=await Promise.all(urls.map(async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error(u);return r.json()}));
+const originals=await Promise.all(urls.map(async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error(u);return r.json()}));
+const {ownerData}=await import('./update-data.js?v=shared1');
+const [p,s,l]=await ownerData(originals);
 for(const x of p.records||[]){const n=x.normalized||{};rows.push({type:x.recordType==='rfi'?'RFI':'Submittal',title:n.title||'',detail:[n.location,n.status,n.specificationSection,n.dueDate||n.finalDueDate].filter(Boolean).join(' · '),source:x.sourceDocumentId+' row '+x.sourceRow,ref:n.rfiNumber||n.submittalNumber});}
 for(const x of s.activities||[])rows.push({type:'P6',title:x.name,detail:[x.start,x.finish,x.status].join(' · '),source:s.sourceFile+' row '+x.sourceRow,ref:x.id});
-for(const x of l.activities||[])rows.push({type:'Lookahead',title:x.name,detail:'Building '+x.building+' · '+x.start+' → '+x.finish,source:l.sourceFile+' page '+l.sourcePage+' row '+x.row,ref:'row '+x.row});
+for(const x of l.activities||[])rows.push({type:'Lookahead',title:x.name,detail:'Building '+x.building+' · '+x.start+' → '+x.finish,source:l.sourceFile+(l.sourcePage?' page '+l.sourcePage:'')+' row '+x.row,ref:'row '+x.row});
 function render(){const q=document.getElementById('iq').value.toLowerCase().trim().split(/\s+/).filter(Boolean),t=document.getElementById('it').value;const found=rows.filter(x=>(!t||x.type===t)&&q.every(w=>(x.title+' '+x.detail+' '+x.ref).toLowerCase().includes(w)));document.getElementById('ic').textContent=found.length+' matches from '+rows.length+' indexed source records · showing first 75';document.getElementById('ir').innerHTML=found.slice(0,75).map(x=>'<article style="border-bottom:1px solid #345;padding:12px"><span class="pill">'+safe(x.type)+'</span> <strong>'+safe(x.ref)+' — '+safe(x.title)+'</strong><p>'+safe(x.detail)+'</p><small>Source: '+safe(x.source)+'</small></article>').join('')||'<p>No matches in current imports. This does not establish absence from project records.</p>';}
 document.getElementById('iq').addEventListener('input',render);document.getElementById('it').addEventListener('change',render);render();
 }catch(e){document.getElementById('ic').textContent='Unable to load source data: '+e.message;}

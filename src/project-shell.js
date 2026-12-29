@@ -1,3 +1,5 @@
+import {openUpdates} from './update-panel.js?v=shared1';
+import {release as projectRelease,overlay as overlayShared,watch as watchRelease} from './update-data.js?v=shared1';
 import {defaultWorkspaceRoute} from './workspace-start-route.js';
 import {answerChief} from './chief-workspace.js?v=investigate-20261229a';
 import {workspaceDirectoryPage,buildingBrief} from './workspace-portfolio.js?v=past-due-visible-20261228';
@@ -451,10 +453,10 @@ function buildingWorkspacePage(model, selected = {}) {
   const decisions = (()=>{try{return JSON.parse(localStorage.getItem(decisionKey)||'[]')}catch{return []}})();
   const readiness = section==='schedule'&&!selected.p6ActivityId && buildWorkspaceReadiness({workspace,schedule:model.p6Schedule,rfis:linkedRfis,submittals:connections.submittals,allSubmittals:(model.records||[]).filter(r=>r.recordType==='submittal'),decisions,today:daily.today});
   const showLinks = section==='schedule' && !selected.p6ActivityId;
-  const lookaheadDecisionKey = 'workspaces-mission-companion:building-61-lookahead-mappings:2026-12-16';
+  const lookaheadDecisionKey = 'workspaces-mission-companion:building-61-lookahead-mappings:'+(model.sharedPlanId||'2026-12-16');
   const lookaheadDecisions = (()=>{try{return JSON.parse(localStorage.getItem(lookaheadDecisionKey)||'[]')}catch{return []}})();
   const contractorComparison = showLinks && workspace.id==='building-61' && model.p6Schedule && model.contractorLookahead ? applyLookaheadMappings({comparison:reconcileContractorLookahead({schedule:model.p6Schedule,lookahead:model.contractorLookahead}),schedule:model.p6Schedule,decisions:lookaheadDecisions}) : null;
-  const reviewedCrosswalk = contractorComparison ? reviewedBuilding61Crosswalk({schedule:model.p6Schedule,lookahead:model.contractorLookahead}) : null;
+  const reviewedCrosswalk = contractorComparison && !model.sharedPlanId ? reviewedBuilding61Crosswalk({schedule:model.p6Schedule,lookahead:model.contractorLookahead}) : null;
   const varianceReport = reviewedCrosswalk ? building61VarianceReport({schedule:model.p6Schedule,lookahead:model.contractorLookahead}) : null;
   const workspaceLifecycleId = lifecycleWorkspaceId(workspace);
   const tools = ['schedule', 'submittals', 'rfis', 'drawings', 'specifications', 'documents'];
@@ -645,6 +647,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
   }
   document.querySelector('#missionControlShell')?.setAttribute('hidden', '');
   document.querySelector('#professionalWorkspaceShell')?.setAttribute('hidden', '');
+  const sharedPromise=projectRelease();
   const documents = await engine.documents().catch(() => []);
   const sections = await engine.sections().catch(() => []);
   const model = buildProjectHomeModel({ project: project.manifest?.project, documents: documents.filter(item => item.projectId === project.manifest?.project?.id), milestones: BEDFORD_PROJECT_MILESTONES, workspaces: listBedfordBuildingWorkspaceRecords() });
@@ -735,6 +738,17 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
     }
   } catch { /* narrative schedule remains unavailable without its bundled source */ }
   const sourceDocuments = dedupeByIdentity([...documents, BEDFORD_SCHEDULE_NARRATIVE_DOCUMENT]);
+  const shared=await sharedPromise;
+  const versions=shared.sets;
+  const updated=overlayShared({records:structuredRecords,identityReview:model.identityReview,stagedAt:model.chiefImportDate},versions);
+  structuredRecords=updated.records;
+  model.identityReview=updated.identityReview;
+  model.chiefImportDate=updated.stagedAt;
+  if(versions.p6)model.p6Schedule=versions.p6;
+  if(versions.plan)model.contractorLookahead=versions.plan;
+  model.sharedPlanId=shared.heads.plan||'';
+  if(versions.rfi||versions.submittal)model.importComparison=null;
+  watchRelease(shared);
   structuredRecords = structuredRecords.map(record => ({ ...record, sourceResolution: resolveSource(record, { documents: sourceDocuments, sections }) }));
   model.documentKnowledge = Object.fromEntries(documentsModel.records.map(document => [document.id, buildDocumentKnowledge(document, { records: structuredRecords, specifications: specificationsModel.records, drawings: drawingsModel.records })]));
   const scheduleRecords = structuredRecords.filter(item => item.recordType === 'schedule-activity');
@@ -759,7 +773,8 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
   model.recordEvidenceReport={source:'Accepted project records currently loaded (snapshot, not live Procore)',buildings:Object.fromEntries(model.workspaces.map(workspace=>[String(workspace.buildingId).toUpperCase(),buildingRecordLinks(workspace,structuredRecords,canonicalSpecificationSections)]))};
   model.chiefLinks=relationships;
   model.workspaceConnections = Object.fromEntries(model.workspaces.map(workspace => [workspace.id, buildBuildingWorkspaceKnowledge({ workspace, documents: documentsModel.records, records: structuredRecords, drawings: drawingsModel.records, specifications: specificationsModel.records, drawingRelationships: relationships, milestones: model.milestones, canonicalSections: canonicalSpecificationSections })]));
-  window.__MC_OPEN_NEXT_IMPORT__ = () => openImportReview({ projectId: project.manifest?.project?.id || 'bedford', libraryId: engine.state().activeLibrary, onAccepted: () => window.location.reload() });
+  const localImport = () => openImportReview({ projectId: project.manifest?.project?.id || 'bedford', libraryId: engine.state().activeLibrary, onAccepted: () => window.location.reload() });
+  window.__MC_OPEN_NEXT_IMPORT__=()=>openUpdates({local:localImport,release:shared});
   let active = 'workspaces';
   let selected = {};
   const directory={filter:'all',sort:'priority',query:'',scroll:0};
@@ -843,7 +858,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
             <button data-overview-destination="rfis">RFIs</button><button data-overview-destination="submittals">Submittals</button>
             <button data-overview-destination="drawings">Drawings</button><button data-overview-destination="specifications">Specifications</button>
           </div></details>
-          <button class="next-import" data-import>+ Import</button>
+          <button class="next-import" data-import title="Shared project updates or local import">Import · ${shared.error?'Offline':'v'+shared.version}</button>
           <button class="mc-chief" data-chief="${esc(active)}" title="Ask Chief about ${esc(selected.workspace?.name||(home?'the project':active))}">Ask Chief</button>
           <button type="button" data-lock-workspace title="Lock workspace in all tabs" aria-label="Lock workspace" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;border-radius:8px;padding:8px;color:#1b4d3e;background:#f1f6f3;border:1px solid #d4e2da;font:600 13px system-ui"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8"><rect x="3.5" y="8" width="13" height="10" rx="2"/><path d="M6 8V6a4 4 0 018 0v2M10 12v3"/></svg></button>
         </div>
@@ -1414,7 +1429,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
   root().addEventListener('submit',event=>{
     const form=event.target.closest('[data-lookahead-decision]');if(!form)return;event.preventDefault();
     try{const reviewed=validateLookaheadMapping({schedule:model.p6Schedule,lookahead:model.contractorLookahead,building:'61',row:selected.lookaheadReview?.row,activityId:form.elements.activityId.value.trim(),reviewer:form.elements.reviewer.value,reason:form.elements.reason.value,decision:event.submitter?.value});
-      const key='workspaces-mission-companion:building-61-lookahead-mappings:2026-12-16';const history=JSON.parse(localStorage.getItem(key)||'[]');history.push(reviewed);localStorage.setItem(key,JSON.stringify(history));selected.lookaheadReview=null;render();
+      const key='workspaces-mission-companion:building-61-lookahead-mappings:'+(model.sharedPlanId||'2026-12-16');const history=JSON.parse(localStorage.getItem(key)||'[]');history.push(reviewed);localStorage.setItem(key,JSON.stringify(history));selected.lookaheadReview=null;render();
     }catch(error){form.querySelector('[data-match-error]')?.remove();const msg=document.createElement('p');msg.dataset.matchError='';msg.textContent=error.message;form.append(msg)}
     event.stopImmediatePropagation();
   });

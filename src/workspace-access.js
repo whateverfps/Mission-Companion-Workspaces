@@ -4,6 +4,8 @@ import {salt, digest} from './workspace-key.js?v=login-20261229b';
 const idle = 30 * 60 * 1000;
 const scope = 'mc-access:' + new URL('.', location.href).pathname;
 const session = scope + ':session';
+let reader='';
+window.__mcReadAccess=()=>opened?reader:'';
 const revoke = scope + ':lock';
 const encoder = new TextEncoder();
 const view = document.querySelector('#workspace-content');
@@ -74,14 +76,14 @@ function currentLock(){
 function readSession(){
   try {
     const record = JSON.parse(sessionStorage.getItem(session));
-    if(record?.version===salt && record.generation===currentLock() &&
-       record.at<=Date.now() && Date.now()-record.at<idle) return record.at;
+    if(record?.reader && record?.version===salt && record.generation===currentLock() &&
+       record.at<=Date.now() && Date.now()-record.at<idle){reader=record.reader;return record.at;}
   } catch { /* Require login when storage is unavailable. */ }
   return 0;
 }
 function lock(all=false){
   if(!opened) return;
-  opened=false;
+  opened=false;reader='';
   document.documentElement.style.visibility='hidden';
   clearTimeout(timer);
   try { sessionStorage.removeItem(session); } catch {}
@@ -99,7 +101,7 @@ function check(){
 }
 function recordActivity(at=Date.now()){
   last=at;
-  try { sessionStorage.setItem(session,JSON.stringify({version:salt,at,generation})); } catch {}
+  try { sessionStorage.setItem(session,JSON.stringify({version:salt,at,generation,reader})); } catch {}
   check();
 }
 function openWorkspace(at){
@@ -144,8 +146,10 @@ function openWorkspace(at){
 async function matches(password){
   const key=await crypto.subtle.importKey('raw',encoder.encode(password),'PBKDF2',false,['deriveBits']);
   const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:encoder.encode(salt),
-    iterations:600000,hash:'SHA-256'},key,256);
-  return Array.from(new Uint8Array(bits),x=>x.toString(16).padStart(2,'0')).join('')===digest;
+    iterations:600000,hash:'SHA-256'},key,512);
+  const derived=Array.from(new Uint8Array(bits),x=>x.toString(16).padStart(2,'0')).join('');
+  if(derived.slice(0,64)!==digest)return false;
+  reader=derived.slice(64);return true;
 }
 reveal.addEventListener('click',()=>{
   const show=field.type==='password';

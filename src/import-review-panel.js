@@ -99,11 +99,10 @@ export function openImportReview({
 
       <p class="eyebrow">Project ingestion</p>
 
-      <h1>Import project information</h1>
+      <h1>Local import</h1>
 
       <p class="next-muted">
-        Sources remain preserved and will be reviewed before entering
-        project knowledge.
+        Only this browser will see these imports. Shared releases take priority for updated sources.
       </p>
 
       <button class="next-import" data-choose>
@@ -440,7 +439,7 @@ export function openImportReview({
             : ''
         }
       >
-        Accept project update
+        Save in this browser
       </button>
     `;
   };
