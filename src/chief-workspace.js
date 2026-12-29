@@ -1,7 +1,8 @@
-import {answerInContext} from './chief-conversation.js?v=local-review-1';
+import {investigate,addHazardContext} from './chief-investigation.js';
+import {answerInContext} from './chief-conversation.js?v=investigate-20261229a';
 import {manualPages} from './chief-manual-pages.js?v=local-review-1';
 import {isClauseQuestion,clauseAnswer,passageRelevant} from './chief-clause-evidence.js?v=local-review-1';
-import {wantsLookahead,writeLookahead} from './chief-lookahead.js?v=field-plan-20261228b';
+import {wantsLookahead,writeLookahead} from './chief-lookahead.js?v=investigate-20261229a';
 import {startDecisionFollowup} from './chief-decision-followup.js?v=local-review-1';
 import {registerIntent} from './chief-question-intent.js';
 import {reviewStartDecision} from './chief-decision-review.js?v=local-review-1';
@@ -93,6 +94,11 @@ async function answerResolved(prompt,model,context={},options={}){
    const review=clauseAnswer(q,pages,model,{workspace:w?.id,name,focus:direct});
    if(review)return review;
  }
+ const reviewContext={q,last,model,options,today,all,w,area:area(w),name,lines,add,done,planned,tasks,subs,rfis,recordRef,taskRef,sheetRef,specRef};
+ if(asked.length<2&&!number&&!subId&&!exactTask&&!sheetId){
+   const investigation=investigate(reviewContext);
+   if(investigation)return investigation;
+ }
  const decisionFollowup=!asked.length?startDecisionFollowup(prompt,last):null;
  if(decisionFollowup){
   const refreshed=reviewStartDecision({question:last.decisionQuestion,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
@@ -107,7 +113,7 @@ async function answerResolved(prompt,model,context={},options={}){
   return {...decisionFollowup,content:decisionFollowup.content+'\n\n*The previous assessment could not be recalculated. Counts reflect the prior review, not a fresh verification.*'};
  }
  const decision=asked.length>1||number||subId||exactTask?null:reviewStartDecision({question:prompt,workspace:w,schedule,records:all,today,lookahead:model.contractorLookahead,specifications:model.specificationManual||[]});
- if(decision)return decision;
+ if(decision)return addHazardContext(decision,reviewContext);
  const durationAsk=/\b(ntp|notice to proceed|period of performance|contract (?:completion|duration|end)|project (?:duration|completion|finish|end)|duration of (?:the |this )?(?:project|contract)|how long (?:is|does) (?:the |this )?(?:project|contract))\b/.test(q);
  if(durationAsk&&!asked.length&&!number&&!subId){
    for(const m of BEDFORD_PROJECT_MILESTONES.filter(m=>m.category==='contract'&&/^(Notice to Proceed|Contract Completion)/i.test(m.name))){

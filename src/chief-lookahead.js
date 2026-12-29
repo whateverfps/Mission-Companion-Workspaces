@@ -1,3 +1,6 @@
+import {acceptanceLogic} from './chief-schedule-investigation.js';
+import {hazardFacts} from './chief-investigation.js';
+import {workTopic} from './chief-start-sequence.js?v=local-review-1';
 import {day,label,range,shiftDate} from './schedule-dates.js';
 import {p6Area,areaName} from './p6-schedule-model.js';
 import {findScheduleSubmittalLinks} from './chief-schedule-submittal-links.js?v=local-review-1';
@@ -64,6 +67,17 @@ export function writeLookahead({q,today,w,name,model,tasks,entries,records,rfis,
     if (!later) continue;
     const action=c.id.endsWith(':abatement-aha')?'Ask the contractor for the dated activity hazard analysis (AHA) and its review status before relying on the start.':'Verify the sequence and required sign-off with the contractor.';
     lines.push('**Check sequence · '+c.area+'** · '+target.name.replace(/^(?:start|begin) /i,'').replace(/^./,c=>c.toUpperCase())+' starts '+short(target.start)+', but “'+later.name+'” runs through '+short(later.finish)+' (plan rows '+target.row+' and '+later.row+'). '+action);
+    if(c.id.endsWith(':abatement-aha')){
+      const field=planned.find(r=>r.row===target.row && location(r)===c.area && r.name===target.name);
+      if(field){
+        const {direct,general}=hazardFacts({all:records,area:String(field.building).toUpperCase()},workTopic(target.name));
+        const item=direct[0]||general[0];
+        if(item){
+          lines.push('Submittal '+item.number+' rev '+(item.revision||'unspecified')+' · '+(item.ambiguous?'revision unclear':item.status)+' · '+(item.data.location||'location unspecified')+'. Verify the reviewed scope and conditions for '+c.area+'.');
+          recordRef(item);
+        }
+      }
+    }
   }
   for (const l of checks.slice(0,3)) {
     lines.push('**Check before work** · submittal '+l.number+' references '+l.activityId+' ('+(l.ambiguousRevision?'revision unresolved':l.status||'status missing')+'). Verify the disposition and whether this activity depends on it.');
@@ -77,10 +91,8 @@ export function writeLookahead({q,today,w,name,model,tasks,entries,records,rfis,
       lines.push('**Reconcile '+areaName(area)+'** · P6 shows final acceptance '+short(finishOf(acceptance))+' while the contractor plans '+row.name.replace(/^(?:start|begin) /i,'')+' through '+short(finishOf(row))+'. Request a current P6 update linking the work to acceptance.');
       taskRef(acceptance);
       const install=baseline.find(t=>p6Area(t)===area && /^VA Install Switch\b/i.test(t.name) && dateOf(t)>finishOf(acceptance));
-      if (install) {
-        lines.push('P6 also shows switch installation on '+short(dateOf(install))+'. Confirm whether that installation falls within the acceptance scope.');
-        taskRef(install);
-      }
+      const sequence=acceptanceLogic(model.p6Schedule,acceptance,install,taskRef);
+      if(sequence)lines.push(sequence);
       break;
     }
   }

@@ -99,7 +99,8 @@ export async function answerInContext(answer, prompt, model, context = {}, optio
  }
  const explain = why.test(q);
  const source = isSource.test(q) || where.test(q) || explain;
- const question = source ? previous.decisionQuestion || previous.lastQuestion || previous.sheet || previous.task ||
+ const revisit = explain && (previous.investigation || /look[- ]?ahead|three[- ]week|3[- ]week/i.test(previous.lastQuestion||''));
+ const question = revisit ? 'Why?' : source ? previous.decisionQuestion || previous.lastQuestion || previous.sheet || previous.task ||
    (previous.record ? 'What is its status?' : previous.section && 'Section ' + previous.section) : resolveQuestion(clean(prompt), previous);
  if (!question) return {content:'Which answer should I check? Give me a topic, record number, drawing or specification section.', chiefScope:'Project wide', chiefFocus:{}, chiefSources:[]};
  // Discard stale entity references when a new explicit topic is introduced.
@@ -112,12 +113,12 @@ export async function answerInContext(answer, prompt, model, context = {}, optio
  if (projectId) focus.projectId = projectId;
  // A short memory of the resolved request permits fresh queries against
  // updated files. Never treat the previous response itself as evidence.
- if (question.length <= 512) focus.lastQuestion = question;
+ if (question.length <= 512) focus.lastQuestion = focus.investigationQuestion || question;
  let content = result.content;
  if (explain && focus.register) {
    const reason = {late:'Open records with a due date before the review date count as past due.', open:'The imported status determines whether a record is open.', revise:'These records have a revision or resubmission status.', approved:'The latest imported revision carries an approval status.'}[focus.status];
    content = (reason || 'The total is based on current register rows matching the requested filters.') + '\n' + result.content;
- } else if (source && !(explain && previous.decisionQuestion)) {
+ } else if (source && !revisit && !(explain && previous.decisionQuestion)) {
    const excerpts = result.content.split('\n').filter(line => line.includes('“') && /PDF p\. \d+/.test(line));
    content = explain && excerpts.length ? excerpts.join('\n') : sourceAnswer(result);
  }
