@@ -1,1 +1,21 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mission Companion | Owner Command</title><link rel="stylesheet" href="./src/owner-command.css"></head><body><script type="module" src="./src/owner-command.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103e33">
+  <link rel="icon" href="./icon.ico">
+  <link id="login-styles" rel="stylesheet" href="./src/workspace-login.css?v=login-20261229a">
+  <title>Login · Mission Companion</title>
+</head>
+<body>
+<div id="login-loading" role="status">Opening Mission Companion…</div>
+<main id="workspace-login" hidden></main>
+<noscript>Enable JavaScript to log in to Mission Companion.</noscript>
+<script type="module" src="./src/workspace-access.js?v=login-20261229a"></script>
+<template id="workspace-content" data-title="Mission Companion | Owner Command">
+<link rel="stylesheet" href="./src/owner-command.css">
+<script type="module" src="./src/owner-command.js?v=login-20261229a"></script>
+</template>
+</body>
+</html>

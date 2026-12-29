@@ -1,15 +1,21 @@
 <!doctype html>
-<html lang="en" data-deployment="pages" data-release="investigate-20261229a">
+<html lang="en" data-deployment="pages" data-release="login-20261229a">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#08131b" />
-  <link rel="icon" href="./icon.ico" />
-  <link rel="stylesheet" href="./src/app.css?v=investigate-20261229a" />
-  <link rel="stylesheet" href="./src/project-shell.css?v=investigate-20261229a" />
-  <title>Mission Companion</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103e33">
+  <link rel="icon" href="./icon.ico">
+  <link id="login-styles" rel="stylesheet" href="./src/workspace-login.css?v=login-20261229a">
+  <title>Login · Mission Companion</title>
 </head>
 <body>
+<div id="login-loading" role="status">Opening Mission Companion…</div>
+<main id="workspace-login" hidden></main>
+<noscript>Enable JavaScript to log in to Mission Companion.</noscript>
+<script type="module" src="./src/workspace-access.js?v=login-20261229a"></script>
+<template id="workspace-content" data-title="Mission Companion">
+  <link rel="stylesheet" href="./src/app.css?v=investigate-20261229a" />
+  <link rel="stylesheet" href="./src/project-shell.css?v=investigate-20261229a" />
   <style>
     #workspaceLaunch{position:fixed;z-index:99999;inset:0;display:grid;place-content:center;background:#f5f6f3;color:#172d25;text-align:center;font:600 24px system-ui,sans-serif;letter-spacing:-.7px}
     #workspaceLaunch small{font:500 14px system-ui,sans-serif;letter-spacing:0;color:#456657;margin-top:10px}
@@ -26,6 +32,7 @@
       if(boot){boot.textContent='Still loading Mission Companion ('+(window.__MC_STARTUP_STAGE__||'startup')+'). If this persists, reload and check diagnostics.';}
     },12000);
   </script>
-  <script type="module" src="./src/app.js?v=investigate-20261229a"></script>
+  <script type="module" src="./src/app.js?v=login-20261229a"></script>
+</template>
 </body>
 </html>

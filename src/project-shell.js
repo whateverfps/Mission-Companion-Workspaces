@@ -845,6 +845,7 @@ export async function mountProjectShell({ project = BEDFORD_PROJECT, onSpecifica
           </div></details>
           <button class="next-import" data-import>+ Import</button>
           <button class="mc-chief" data-chief="${esc(active)}" title="Ask Chief about ${esc(selected.workspace?.name||(home?'the project':active))}">Ask Chief</button>
+          <button type="button" data-lock-workspace title="Lock workspace in all tabs" aria-label="Lock workspace" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;border-radius:8px;padding:8px;color:#1b4d3e;background:#f1f6f3;border:1px solid #d4e2da;font:600 13px system-ui"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8"><rect x="3.5" y="8" width="13" height="10" rx="2"/><path d="M6 8V6a4 4 0 018 0v2M10 12v3"/></svg></button>
         </div>
       </header>
       ${!home&&(!selected.workspace||active!=='workspaces')?'<div class="mc-return"><button data-nav="workspaces">← Workspaces</button></div>':''}
