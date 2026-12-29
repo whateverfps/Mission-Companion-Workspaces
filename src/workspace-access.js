@@ -1,4 +1,4 @@
-import {salt, digest} from './workspace-key.js?v=login-20261229a';
+import {salt, digest} from './workspace-key.js?v=login-20261229b';
 
 // This shared login controls the visible UI. Public GitHub files remain public.
 const idle = 30 * 60 * 1000;
